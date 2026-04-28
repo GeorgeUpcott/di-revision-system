@@ -1,0 +1,6385 @@
+{
+  "library_version": "2.1",
+  "source": "Design Integration DWG Block Database",
+  "last_updated": "2026-04-24",
+  "devices": [
+    {
+      "id": "audinate_adp_usb",
+      "label": "DANTE USB\nI/O ADAPTER",
+      "manufacturer": "AUDINATE",
+      "model": "ADP-USB-AU-2X2",
+      "category": "dante_adapter",
+      "zone": "rack",
+      "patterns": [
+        "ADP-USB-AU-2X2",
+        "DANTE.*USB"
+      ],
+      "inputs": [
+        [
+          "LAN",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "USB",
+          "usb_a"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "verified": true
+    },
+    {
+      "id": "crestron_am_3100_wf",
+      "label": "WIRELESS AIRMEDIA\nRECEIVER WITH WI-FI",
+      "manufacturer": "CRESTRON",
+      "model": "AM-3100-WF",
+      "category": "wireless_presentation",
+      "zone": "tech_position",
+      "patterns": [
+        "AM-3100-WF",
+        "AM3100WF",
+        "AirMedia.*3100.*WF"
+      ],
+      "inputs": [
+        [
+          "USB-A USB 2.0",
+          "usb_a"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ],
+        [
+          "RJ45 LAN PoE+",
+          "rj45"
+        ],
+        [
+          "USB-A USB 3.0",
+          "usb_a"
+        ],
+        [
+          "USB-B USB 3.0",
+          "usb_b"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUT",
+          "hdmi"
+        ]
+      ],
+      "lan_ports": [
+        "RJ45 LAN PoE+"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_am_3100_wf_i",
+      "label": "WIRELESS AIRMEDIA\nRECEIVER WITH WIFI",
+      "manufacturer": "CRESTRON",
+      "model": "AM-3100-WF-I",
+      "category": "wireless_presentation",
+      "zone": "tech_position",
+      "patterns": [
+        "AM-3100-WF-I",
+        "AM3100WFI"
+      ],
+      "inputs": [
+        [
+          "USB-A USB 2.0",
+          "usb_a"
+        ],
+        [
+          "DC POWER",
+          "dc"
+        ],
+        [
+          "USB-A USB 3.0",
+          "usb_a"
+        ],
+        [
+          "RJ45 LAN PoE+",
+          "rj45"
+        ],
+        [
+          "USB-B USB 3.0",
+          "usb_b"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI",
+          "hdmi"
+        ]
+      ],
+      "lan_ports": [
+        "RJ45 LAN PoE+"
+      ],
+      "verified": true
+    },
+    {
+      "id": "crestron_am_3200",
+      "label": "WIRELESS AIRMEDIA\nRECEIVER",
+      "manufacturer": "CRESTRON",
+      "model": "AM-3200",
+      "category": "wireless_presentation",
+      "zone": "tech_position",
+      "patterns": [
+        "AM-3200\\b",
+        "AM3200(?!-)"
+      ],
+      "inputs": [
+        [
+          "HDMI INPUT",
+          "hdmi"
+        ],
+        [
+          "USB-A USB 2.0",
+          "usb_a"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ],
+        [
+          "RJ45 LAN PoE+",
+          "rj45"
+        ],
+        [
+          "RJ45 AUX",
+          "rj45"
+        ],
+        [
+          "USB-A USB 3.0",
+          "usb_a"
+        ],
+        [
+          "USB-B USB 3.0",
+          "usb_b"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUTPUT",
+          "hdmi"
+        ],
+        [
+          "IR",
+          "phx2"
+        ],
+        [
+          "COM",
+          "phx5"
+        ],
+        [
+          "AUDIO OUT",
+          "phx5"
+        ]
+      ],
+      "lan_ports": [
+        "RJ45 LAN PoE+"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_am_3200_wf_i",
+      "label": "WIRELESS AIRMEDIA\nRECEIVER WITH WI-FI",
+      "manufacturer": "CRESTRON",
+      "model": "AM-3200-WF-I",
+      "category": "wireless_presentation",
+      "zone": "tech_position",
+      "patterns": [
+        "AM-3200-WF-I",
+        "AM3200WFI"
+      ],
+      "inputs": [
+        [
+          "HDMI INPUT",
+          "hdmi"
+        ],
+        [
+          "USB-A USB 2.0",
+          "usb_a"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ],
+        [
+          "RJ45 LAN PoE+",
+          "rj45"
+        ],
+        [
+          "RJ45 AUX",
+          "rj45"
+        ],
+        [
+          "USB-A USB 3.0",
+          "usb_a"
+        ],
+        [
+          "USB-B USB 3.0",
+          "usb_b"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUTPUT",
+          "hdmi"
+        ],
+        [
+          "IR",
+          "phx2"
+        ],
+        [
+          "COM",
+          "phx5"
+        ],
+        [
+          "AUDIO OUT",
+          "phx5"
+        ]
+      ],
+      "lan_ports": [
+        "RJ45 LAN PoE+"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_am_tx3_100",
+      "label": "AIRMEDIA SERIES 3\nCONNECT ADAPTOR",
+      "manufacturer": "CRESTRON",
+      "model": "AM-TX3-100",
+      "category": "wireless_transmitter",
+      "zone": "tabletop",
+      "patterns": [
+        "AM-TX3-100",
+        "AMTX3100"
+      ],
+      "inputs": [
+        [
+          "ANT-A",
+          "sma"
+        ],
+        [
+          "ANT-B",
+          "sma"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [],
+      "verified": true
+    },
+    {
+      "id": "crestron_amp_x300",
+      "label": "2-CHANNEL\nPOWER AMPLIFIER",
+      "manufacturer": "CRESTRON",
+      "model": "AMP-X300",
+      "category": "amplifier",
+      "zone": "rack",
+      "patterns": [
+        "AMP-X300(?!-)",
+        "AMPX300"
+      ],
+      "inputs": [
+        [
+          "AUDIO IN 1",
+          "phx3"
+        ],
+        [
+          "AUDIO IN 2",
+          "phx3"
+        ],
+        [
+          "AC INLET",
+          "c13"
+        ]
+      ],
+      "outputs": [
+        [
+          "SPKR OUT 1",
+          "phx2"
+        ],
+        [
+          "SPKR OUT 2",
+          "phx2"
+        ]
+      ],
+      "lan_ports": [],
+      "verified": false
+    },
+    {
+      "id": "crestron_amp_x300t",
+      "label": "2-CHANNEL 70/100V\nPOWER AMPLIFIER",
+      "manufacturer": "CRESTRON",
+      "model": "AMP-X300T",
+      "category": "amplifier",
+      "zone": "rack",
+      "patterns": [
+        "AMP-X300T",
+        "AMPX300T"
+      ],
+      "inputs": [
+        [
+          "AUDIO IN 1",
+          "phx3"
+        ],
+        [
+          "AUDIO IN 2",
+          "phx3"
+        ],
+        [
+          "AC INLET",
+          "c13"
+        ]
+      ],
+      "outputs": [
+        [
+          "SPKR OUT 1",
+          "phx2"
+        ],
+        [
+          "SPKR OUT 2",
+          "phx2"
+        ]
+      ],
+      "lan_ports": [],
+      "verified": false
+    },
+    {
+      "id": "crestron_avia_swamp_24",
+      "label": "24X8 AUDIO\nPROCESSOR",
+      "manufacturer": "CRESTRON",
+      "model": "AVIA SWAMP-24",
+      "category": "dsp_core",
+      "zone": "rack",
+      "patterns": [
+        "SWAMP-24",
+        "SWAMP24",
+        "AVIA.*SWAMP"
+      ],
+      "inputs": [
+        [
+          "MIC/LINE IN 1-24",
+          "phx3"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "AC INLET",
+          "c13"
+        ]
+      ],
+      "outputs": [
+        [
+          "AUDIO OUT 1-8",
+          "phx3"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_c2n_io",
+      "label": "CRESNET\nI/O MODULE",
+      "manufacturer": "CRESTRON",
+      "model": "C2N-IO",
+      "category": "control_module",
+      "zone": "rack",
+      "patterns": [
+        "\\bC2N-IO\\b",
+        "C2NIO"
+      ],
+      "inputs": [
+        [
+          "CRESNET",
+          "phx4"
+        ],
+        [
+          "DIG IN 1",
+          "phx"
+        ],
+        [
+          "DIG IN 2",
+          "phx"
+        ],
+        [
+          "DIG IN 3",
+          "phx"
+        ],
+        [
+          "DIG IN 4",
+          "phx"
+        ]
+      ],
+      "outputs": [
+        [
+          "DIG OUT 1",
+          "phx"
+        ],
+        [
+          "DIG OUT 2",
+          "phx"
+        ],
+        [
+          "DIG OUT 3",
+          "phx"
+        ],
+        [
+          "DIG OUT 4",
+          "phx"
+        ]
+      ],
+      "lan_ports": [],
+      "verified": false
+    },
+    {
+      "id": "crestron_cen_io_com_102",
+      "label": "2-PORT SERIAL\nCONTROL MODULE",
+      "manufacturer": "CRESTRON",
+      "model": "CEN-IO-COM-102",
+      "category": "control_module",
+      "zone": "rack",
+      "patterns": [
+        "CEN-IO-COM-102",
+        "CENIOCOM102"
+      ],
+      "inputs": [
+        [
+          "LAN PoE",
+          "rj45"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "COM 1",
+          "phx5"
+        ],
+        [
+          "COM 2",
+          "phx5"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_cen_io_ir_104",
+      "label": "4-PORT IR\nCONTROL MODULE",
+      "manufacturer": "CRESTRON",
+      "model": "CEN-IO-IR-104",
+      "category": "control_module",
+      "zone": "rack",
+      "patterns": [
+        "CEN-IO-IR-104",
+        "CENIOIR104"
+      ],
+      "inputs": [
+        [
+          "LAN PoE",
+          "rj45"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "IR 1",
+          "phx2"
+        ],
+        [
+          "IR 2",
+          "phx2"
+        ],
+        [
+          "IR 3",
+          "phx2"
+        ],
+        [
+          "IR 4",
+          "phx2"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_cen_io_rly_104",
+      "label": "4-PORT RELAY\nCONTROL MODULE",
+      "manufacturer": "CRESTRON",
+      "model": "CEN-IO-RY-104",
+      "category": "control_module",
+      "zone": "rack",
+      "patterns": [
+        "CEN-IO-RY-104",
+        "CEN-IO-RLY-104",
+        "CENIORY104"
+      ],
+      "inputs": [
+        [
+          "LAN PoE",
+          "rj45"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "RELAY 1",
+          "phx2"
+        ],
+        [
+          "RELAY 2",
+          "phx2"
+        ],
+        [
+          "RELAY 3",
+          "phx2"
+        ],
+        [
+          "RELAY 4",
+          "phx2"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_cen_swpoe_16",
+      "label": "16-PORT MANAGED\nPOE+ SWITCH",
+      "manufacturer": "CRESTRON",
+      "model": "CEN-SWPOE-16",
+      "category": "network_switch",
+      "zone": "rack",
+      "patterns": [
+        "CEN-SWPOE-16",
+        "CENSWPOE16"
+      ],
+      "inputs": [
+        [
+          "AC INLET",
+          "c13"
+        ]
+      ],
+      "outputs": [
+        [
+          "PoE 1-16",
+          "rj45"
+        ],
+        [
+          "UPLINK 1",
+          "sfp"
+        ],
+        [
+          "UPLINK 2",
+          "sfp"
+        ]
+      ],
+      "lan_ports": [],
+      "verified": false
+    },
+    {
+      "id": "crestron_cen_swpoe_8",
+      "label": "8-PORT MANAGED\nPOE+ SWITCH",
+      "manufacturer": "CRESTRON",
+      "model": "CEN-SWPOE-8",
+      "category": "network_switch",
+      "zone": "rack",
+      "patterns": [
+        "CEN-SWPOE-8",
+        "CENSWPOE8"
+      ],
+      "inputs": [
+        [
+          "AC INLET",
+          "c13"
+        ]
+      ],
+      "outputs": [
+        [
+          "PoE 1",
+          "rj45"
+        ],
+        [
+          "PoE 2",
+          "rj45"
+        ],
+        [
+          "PoE 3",
+          "rj45"
+        ],
+        [
+          "PoE 4",
+          "rj45"
+        ],
+        [
+          "PoE 5",
+          "rj45"
+        ],
+        [
+          "PoE 6",
+          "rj45"
+        ],
+        [
+          "PoE 7",
+          "rj45"
+        ],
+        [
+          "PoE 8",
+          "rj45"
+        ],
+        [
+          "UPLINK 1",
+          "sfp"
+        ],
+        [
+          "UPLINK 2",
+          "sfp"
+        ]
+      ],
+      "lan_ports": [],
+      "verified": false
+    },
+    {
+      "id": "crestron_clw_dimex_p",
+      "label": "IN-WALL\nDIMMER",
+      "manufacturer": "CRESTRON",
+      "model": "CLW-DIMEX-P",
+      "category": "lighting_control",
+      "zone": "rack",
+      "patterns": [
+        "CLW-DIMEX-P",
+        "CLWDIMEXP"
+      ],
+      "inputs": [
+        [
+          "AC INLET",
+          "c13"
+        ],
+        [
+          "CRESNET",
+          "phx4"
+        ]
+      ],
+      "outputs": [
+        [
+          "LOAD OUT",
+          "screw"
+        ]
+      ],
+      "lan_ports": [],
+      "verified": false
+    },
+    {
+      "id": "crestron_cp4",
+      "label": "4-SERIES CONTROL\nSYSTEM",
+      "manufacturer": "CRESTRON",
+      "model": "CP4",
+      "category": "control_processor",
+      "zone": "rack",
+      "patterns": [
+        "\\bCP4\\b(?!N)"
+      ],
+      "inputs": [
+        [
+          "I/O 1",
+          "phx"
+        ],
+        [
+          "I/O 2",
+          "phx"
+        ],
+        [
+          "I/O 3",
+          "phx"
+        ],
+        [
+          "I/O 4",
+          "phx"
+        ],
+        [
+          "I/O 5",
+          "phx"
+        ],
+        [
+          "I/O 6",
+          "phx"
+        ],
+        [
+          "I/O 7",
+          "phx"
+        ],
+        [
+          "I/O 8",
+          "phx"
+        ],
+        [
+          "USB",
+          "usb_a"
+        ],
+        [
+          "COMPUTER",
+          "usb_b"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "RELAY 1",
+          "phx2"
+        ],
+        [
+          "RELAY 2",
+          "phx2"
+        ],
+        [
+          "RELAY 3",
+          "phx2"
+        ],
+        [
+          "RELAY 4",
+          "phx2"
+        ],
+        [
+          "RELAY 5",
+          "phx2"
+        ],
+        [
+          "RELAY 6",
+          "phx2"
+        ],
+        [
+          "RELAY 7",
+          "phx2"
+        ],
+        [
+          "RELAY 8",
+          "phx2"
+        ],
+        [
+          "IR/SERIAL 1",
+          "phx2"
+        ],
+        [
+          "IR/SERIAL 2",
+          "phx2"
+        ],
+        [
+          "IR/SERIAL 3",
+          "phx2"
+        ],
+        [
+          "IR/SERIAL 4",
+          "phx2"
+        ],
+        [
+          "IR/SERIAL 5",
+          "phx2"
+        ],
+        [
+          "IR/SERIAL 6",
+          "phx2"
+        ],
+        [
+          "IR/SERIAL 7",
+          "phx2"
+        ],
+        [
+          "IR/SERIAL 8",
+          "phx2"
+        ],
+        [
+          "COM 1",
+          "phx5"
+        ],
+        [
+          "COM 2",
+          "phx3"
+        ],
+        [
+          "COM 3",
+          "phx3"
+        ],
+        [
+          "NET",
+          "phx4"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_cp4n",
+      "label": "4-SERIES CONTROL\nSYSTEM",
+      "manufacturer": "CRESTRON",
+      "model": "CP4N",
+      "category": "control_processor",
+      "zone": "rack",
+      "patterns": [
+        "\\bCP4N\\b"
+      ],
+      "inputs": [
+        [
+          "I/O 1",
+          "phx"
+        ],
+        [
+          "I/O 2",
+          "phx"
+        ],
+        [
+          "I/O 3",
+          "phx"
+        ],
+        [
+          "I/O 4",
+          "phx"
+        ],
+        [
+          "I/O 5",
+          "phx"
+        ],
+        [
+          "I/O 6",
+          "phx"
+        ],
+        [
+          "I/O 7",
+          "phx"
+        ],
+        [
+          "I/O 8",
+          "phx"
+        ],
+        [
+          "USB",
+          "usb_a"
+        ],
+        [
+          "COMPUTER",
+          "usb_b"
+        ],
+        [
+          "SUBNET",
+          "rj45"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "RELAY 1",
+          "phx2"
+        ],
+        [
+          "RELAY 2",
+          "phx2"
+        ],
+        [
+          "RELAY 3",
+          "phx2"
+        ],
+        [
+          "RELAY 4",
+          "phx2"
+        ],
+        [
+          "RELAY 5",
+          "phx2"
+        ],
+        [
+          "RELAY 6",
+          "phx2"
+        ],
+        [
+          "RELAY 7",
+          "phx2"
+        ],
+        [
+          "RELAY 8",
+          "phx2"
+        ],
+        [
+          "IR/SERIAL 1",
+          "phx2"
+        ],
+        [
+          "IR/SERIAL 2",
+          "phx2"
+        ],
+        [
+          "IR/SERIAL 3",
+          "phx2"
+        ],
+        [
+          "IR/SERIAL 4",
+          "phx2"
+        ],
+        [
+          "IR/SERIAL 5",
+          "phx2"
+        ],
+        [
+          "IR/SERIAL 6",
+          "phx2"
+        ],
+        [
+          "IR/SERIAL 7",
+          "phx2"
+        ],
+        [
+          "IR/SERIAL 8",
+          "phx2"
+        ],
+        [
+          "COM 1",
+          "phx5"
+        ],
+        [
+          "COM 2",
+          "phx3"
+        ],
+        [
+          "COM 3",
+          "phx3"
+        ],
+        [
+          "NET",
+          "phx4"
+        ]
+      ],
+      "lan_ports": [
+        "LAN",
+        "SUBNET"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_din_ap3",
+      "label": "DIN RAIL\nCONTROL PROCESSOR",
+      "manufacturer": "CRESTRON",
+      "model": "DIN-AP3",
+      "category": "control_processor",
+      "zone": "rack",
+      "patterns": [
+        "DIN-AP3",
+        "DINAP3"
+      ],
+      "inputs": [
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "CRESNET",
+          "phx4"
+        ],
+        [
+          "I/O 1",
+          "phx"
+        ],
+        [
+          "I/O 2",
+          "phx"
+        ],
+        [
+          "24VDC",
+          "phx"
+        ]
+      ],
+      "outputs": [
+        [
+          "COM 1",
+          "phx5"
+        ],
+        [
+          "COM 2",
+          "phx5"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_dm_md16x16_cpu3_rps",
+      "label": "16X16 DIGITALMEDIA\nSWITCHER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-MD16X16-CPU3-RPS",
+      "category": "dm_switcher",
+      "zone": "rack",
+      "patterns": [
+        "DM-MD16X16-CPU3-RPS",
+        "DMMD16X16"
+      ],
+      "inputs": [
+        [
+          "AC INLET",
+          "c13"
+        ],
+        [
+          "COMPUTER",
+          "usb_b"
+        ],
+        [
+          "SERVICE",
+          "rj45"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "USB DMC-CPU3",
+          "usb_a"
+        ],
+        [
+          "CONTENT",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN"
+      ],
+      "verified": true
+    },
+    {
+      "id": "crestron_dm_md32x32_cpu3",
+      "label": "32X32 DIGITALMEDIA\nSWITCHER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-MD32X32-CPU3",
+      "category": "dm_switcher",
+      "zone": "rack",
+      "patterns": [
+        "DM-MD32X32-CPU3(?!-RPS)",
+        "DMMD32X32(?!RPS)"
+      ],
+      "inputs": [
+        [
+          "AC INLET",
+          "c13"
+        ],
+        [
+          "COMPUTER",
+          "usb_b"
+        ],
+        [
+          "SERVICE",
+          "rj45"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "USB DMC-CPU3",
+          "usb_a"
+        ],
+        [
+          "CONTENT",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN"
+      ],
+      "verified": true
+    },
+    {
+      "id": "crestron_dm_md32x32_cpu3_rps",
+      "label": "32X32 DIGITALMEDIA\nSWITCHER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-MD32X32-CPU3-RPS",
+      "category": "dm_switcher",
+      "zone": "rack",
+      "patterns": [
+        "DM-MD32X32-CPU3-RPS",
+        "DMMD32X32RPS"
+      ],
+      "inputs": [
+        [
+          "AC INLET",
+          "c13"
+        ],
+        [
+          "COMPUTER",
+          "usb_b"
+        ],
+        [
+          "SERVICE",
+          "rj45"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "USB DMC-CPU3",
+          "usb_a"
+        ],
+        [
+          "CONTENT",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN"
+      ],
+      "verified": true
+    },
+    {
+      "id": "crestron_dm_md8x8_cpu3_rps",
+      "label": "8X8 DIGITALMEDIA\nSWITCHER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-MD8X8-CPU3-RPS",
+      "category": "dm_switcher",
+      "zone": "rack",
+      "patterns": [
+        "DM-MD8X8-CPU3-RPS",
+        "DMMD8X8"
+      ],
+      "inputs": [
+        [
+          "AC INLET",
+          "c13"
+        ],
+        [
+          "COMPUTER",
+          "usb_b"
+        ],
+        [
+          "SERVICE",
+          "rj45"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "USB DMC-CPU3",
+          "usb_a"
+        ],
+        [
+          "CONTENT",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN"
+      ],
+      "verified": true
+    },
+    {
+      "id": "crestron_dm_nvx_350",
+      "label": "NETWORK AV\nENCODER/DECODER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-NVX-350",
+      "category": "encoder_decoder",
+      "zone": "under_tabletop",
+      "patterns": [
+        "DM-NVX-350(?!C)",
+        "DMNVX350"
+      ],
+      "inputs": [
+        [
+          "HDMI INPUT",
+          "hdmi"
+        ],
+        [
+          "CONSOLE",
+          "micro_b"
+        ],
+        [
+          "AUDIO",
+          "phx5"
+        ],
+        [
+          "IR 1",
+          "phx2"
+        ],
+        [
+          "IR 2",
+          "phx2"
+        ],
+        [
+          "COM",
+          "phx5"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUTPUT",
+          "hdmi"
+        ],
+        [
+          "LAN 1",
+          "rj45"
+        ],
+        [
+          "LAN 2",
+          "rj45"
+        ],
+        [
+          "LAN 3",
+          "rj45"
+        ],
+        [
+          "LAN 4",
+          "rj45"
+        ],
+        [
+          "SFP LAN",
+          "sfp"
+        ]
+      ],
+      "lan_ports": [
+        "LAN 1",
+        "LAN 2"
+      ],
+      "has_transformer": true,
+      "verified": false
+    },
+    {
+      "id": "crestron_dm_nvx_351",
+      "label": "NETWORK AV\nENCODER/DECODER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-NVX-351",
+      "category": "encoder_decoder",
+      "zone": "under_tabletop",
+      "patterns": [
+        "DM-NVX-351(?!C)",
+        "DMNVX351"
+      ],
+      "inputs": [
+        [
+          "HDMI INPUT",
+          "hdmi"
+        ],
+        [
+          "CONSOLE",
+          "micro_b"
+        ],
+        [
+          "AUDIO",
+          "phx5"
+        ],
+        [
+          "IR 1",
+          "phx2"
+        ],
+        [
+          "IR 2",
+          "phx2"
+        ],
+        [
+          "COM",
+          "phx5"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUTPUT",
+          "hdmi"
+        ],
+        [
+          "LAN 1",
+          "rj45"
+        ],
+        [
+          "LAN 2",
+          "rj45"
+        ],
+        [
+          "LAN 3",
+          "rj45"
+        ],
+        [
+          "LAN 4",
+          "rj45"
+        ],
+        [
+          "SFP LAN",
+          "sfp"
+        ]
+      ],
+      "lan_ports": [
+        "LAN 1",
+        "LAN 2"
+      ],
+      "has_transformer": true,
+      "verified": false
+    },
+    {
+      "id": "crestron_dm_nvx_360",
+      "label": "NETWORK AV\nENCODER/DECODER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-NVX-360",
+      "category": "encoder_decoder",
+      "zone": "under_tabletop",
+      "patterns": [
+        "DM-NVX-360",
+        "DMNVX360"
+      ],
+      "inputs": [
+        [
+          "HDMI INPUT",
+          "hdmi"
+        ],
+        [
+          "HOST",
+          "usb_a"
+        ],
+        [
+          "DEVICE",
+          "usb_c"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "OUTPUT",
+          "hdmi"
+        ],
+        [
+          "IR 1",
+          "phx2"
+        ],
+        [
+          "IR 2",
+          "phx2"
+        ],
+        [
+          "COM",
+          "phx5"
+        ],
+        [
+          "HID",
+          "usb_a"
+        ],
+        [
+          "AUDIO I/O",
+          "phx5"
+        ],
+        [
+          "LAN 1",
+          "rj45"
+        ],
+        [
+          "LAN 2",
+          "rj45"
+        ],
+        [
+          "LAN 3",
+          "rj45"
+        ],
+        [
+          "LAN 4",
+          "rj45"
+        ],
+        [
+          "SFP LAN",
+          "sfp"
+        ]
+      ],
+      "lan_ports": [
+        "LAN 1",
+        "LAN 2",
+        "LAN 3",
+        "LAN 4"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_dm_nvx_363",
+      "label": "NETWORK AV\nENCODER/DECODER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-NVX-363",
+      "category": "encoder_decoder",
+      "zone": "under_tabletop",
+      "patterns": [
+        "DM-NVX-363",
+        "DMNVX363"
+      ],
+      "inputs": [
+        [
+          "HDMI INPUT",
+          "hdmi"
+        ],
+        [
+          "HOST",
+          "usb_a"
+        ],
+        [
+          "DEVICE",
+          "usb_c"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "OUTPUT",
+          "hdmi"
+        ],
+        [
+          "IR 1",
+          "phx2"
+        ],
+        [
+          "IR 2",
+          "phx2"
+        ],
+        [
+          "COM",
+          "phx5"
+        ],
+        [
+          "HID",
+          "usb_a"
+        ],
+        [
+          "AUDIO I/O",
+          "phx5"
+        ],
+        [
+          "LAN 1",
+          "rj45"
+        ],
+        [
+          "LAN 2",
+          "rj45"
+        ],
+        [
+          "LAN 3",
+          "rj45"
+        ],
+        [
+          "LAN 4",
+          "rj45"
+        ],
+        [
+          "SFP LAN",
+          "sfp"
+        ]
+      ],
+      "lan_ports": [
+        "LAN 1",
+        "LAN 2",
+        "LAN 3",
+        "LAN 4"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_dm_nvx_d20",
+      "label": "NETWORK AV\nDECODER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-NVX-D20",
+      "category": "encoder_decoder",
+      "zone": "display_wall",
+      "patterns": [
+        "DM-NVX-D20(?!0)",
+        "DMNVXD20(?!0)"
+      ],
+      "inputs": [
+        [
+          "AUDIO",
+          "phx5"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUTPUT",
+          "hdmi"
+        ],
+        [
+          "IR",
+          "phx2"
+        ],
+        [
+          "COM",
+          "phx5"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "has_transformer": true,
+      "verified": false
+    },
+    {
+      "id": "crestron_dm_nvx_d30",
+      "label": "NETWORK AV\nDECODER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-NVX-D30",
+      "category": "encoder_decoder",
+      "zone": "display_wall",
+      "patterns": [
+        "DM-NVX-D30",
+        "DMNVXD30"
+      ],
+      "inputs": [
+        [
+          "CONSOLE",
+          "micro_b"
+        ],
+        [
+          "AUDIO",
+          "phx5"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUTPUT",
+          "hdmi"
+        ],
+        [
+          "IR 1",
+          "phx2"
+        ],
+        [
+          "IR 2",
+          "phx2"
+        ],
+        [
+          "COM",
+          "phx5"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_dm_nvx_d3100",
+      "label": "NETWORK AV\nDECODER 4K60 4:4:4",
+      "manufacturer": "CRESTRON",
+      "model": "DM-NVX-D3100",
+      "category": "encoder_decoder",
+      "zone": "display_wall",
+      "patterns": [
+        "DM-NVX-D3100",
+        "DMNVXD3100"
+      ],
+      "inputs": [
+        [
+          "HOST",
+          "usb_a"
+        ],
+        [
+          "DEVICE",
+          "usb_c"
+        ],
+        [
+          "AUDIO I/O",
+          "phx5"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUTPUT",
+          "hdmi"
+        ],
+        [
+          "IR 1",
+          "phx2"
+        ],
+        [
+          "IR 2",
+          "phx2"
+        ],
+        [
+          "COM",
+          "phx5"
+        ],
+        [
+          "HID",
+          "usb_a"
+        ],
+        [
+          "LAN 1",
+          "rj45"
+        ],
+        [
+          "LAN 2",
+          "rj45"
+        ],
+        [
+          "SFP LAN",
+          "sfp"
+        ]
+      ],
+      "lan_ports": [
+        "LAN 1",
+        "LAN 2"
+      ],
+      "has_transformer": true,
+      "verified": false
+    },
+    {
+      "id": "crestron_dm_nvx_d80",
+      "label": "NETWORK AV\nDECODER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-NVX-D80-IOAV",
+      "category": "encoder_decoder",
+      "zone": "display_wall",
+      "patterns": [
+        "DM-NVX-D80",
+        "DMNVXD80"
+      ],
+      "inputs": [
+        [
+          "CONSOLE",
+          "micro_b"
+        ],
+        [
+          "AUDIO",
+          "phx5"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUTPUT",
+          "hdmi"
+        ],
+        [
+          "IR 1",
+          "phx2"
+        ],
+        [
+          "IR 2",
+          "phx2"
+        ],
+        [
+          "COM",
+          "phx5"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "has_transformer": true,
+      "verified": false
+    },
+    {
+      "id": "crestron_dm_nvx_e20",
+      "label": "NETWORK AV\nENCODER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-NVX-E20",
+      "category": "encoder_decoder",
+      "zone": "under_tabletop",
+      "patterns": [
+        "DM-NVX-E20(?!0)",
+        "DMNVXE20(?!0)"
+      ],
+      "inputs": [
+        [
+          "HDMI INPUT",
+          "hdmi"
+        ],
+        [
+          "AUDIO",
+          "phx5"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "IR",
+          "phx2"
+        ],
+        [
+          "COM",
+          "phx5"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "has_transformer": true,
+      "verified": false
+    },
+    {
+      "id": "crestron_dm_nvx_e30",
+      "label": "NETWORK AV\nENCODER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-NVX-E30",
+      "category": "encoder_decoder",
+      "zone": "under_tabletop",
+      "patterns": [
+        "DM-NVX-E30",
+        "DMNVXE30"
+      ],
+      "inputs": [
+        [
+          "HDMI INPUT",
+          "hdmi"
+        ],
+        [
+          "CONSOLE",
+          "micro_b"
+        ],
+        [
+          "AUDIO",
+          "phx5"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "IR 1",
+          "phx"
+        ],
+        [
+          "IR 2",
+          "phx"
+        ],
+        [
+          "COM",
+          "phx"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_dm_nvx_e3100",
+      "label": "NETWORK AV\nENCODER 4K60 4:4:4",
+      "manufacturer": "CRESTRON",
+      "model": "DM-NVX-E3100",
+      "category": "encoder_decoder",
+      "zone": "under_tabletop",
+      "patterns": [
+        "DM-NVX-E3100",
+        "DMNVXE3100"
+      ],
+      "inputs": [
+        [
+          "HDMI INPUT",
+          "hdmi"
+        ],
+        [
+          "DP INPUT",
+          "dp"
+        ],
+        [
+          "HOST",
+          "usb_a"
+        ],
+        [
+          "DEVICE",
+          "usb_c"
+        ],
+        [
+          "AUDIO I/O",
+          "phx5"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUTPUT",
+          "hdmi"
+        ],
+        [
+          "IR 1",
+          "phx2"
+        ],
+        [
+          "IR 2",
+          "phx2"
+        ],
+        [
+          "COM",
+          "phx5"
+        ],
+        [
+          "HID",
+          "usb_a"
+        ],
+        [
+          "LAN 1",
+          "rj45"
+        ],
+        [
+          "LAN 2",
+          "rj45"
+        ],
+        [
+          "SFP LAN",
+          "sfp"
+        ]
+      ],
+      "lan_ports": [
+        "LAN 1",
+        "LAN 2"
+      ],
+      "has_transformer": true,
+      "verified": false
+    },
+    {
+      "id": "crestron_dm_nvx_e760",
+      "label": "NETWORK AV ENCODER\nWITH DM INPUT",
+      "manufacturer": "CRESTRON",
+      "model": "DM-NVX-E760",
+      "category": "encoder_decoder",
+      "zone": "under_tabletop",
+      "patterns": [
+        "DM-NVX-E760",
+        "DMNVXE760"
+      ],
+      "inputs": [
+        [
+          "DM INPUT",
+          "rj45"
+        ],
+        [
+          "CONSOLE",
+          "micro_b"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "AUDIO OUT",
+          "phx5"
+        ],
+        [
+          "LAN 1",
+          "rj45"
+        ],
+        [
+          "LAN 2",
+          "rj45"
+        ],
+        [
+          "LAN 3",
+          "rj45"
+        ],
+        [
+          "SFP LAN",
+          "sfp"
+        ]
+      ],
+      "lan_ports": [
+        "LAN 1",
+        "LAN 2",
+        "LAN 3"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_dm_nvx_e80",
+      "label": "NETWORK AV\nENCODER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-NVX-E80-IOAV",
+      "category": "encoder_decoder",
+      "zone": "under_tabletop",
+      "patterns": [
+        "DM-NVX-E80",
+        "DMNVXE80"
+      ],
+      "inputs": [
+        [
+          "HDMI INPUT",
+          "hdmi"
+        ],
+        [
+          "CONSOLE",
+          "micro_b"
+        ],
+        [
+          "AUDIO",
+          "phx5"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "IR 1",
+          "phx2"
+        ],
+        [
+          "IR 2",
+          "phx2"
+        ],
+        [
+          "COM",
+          "phx5"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "has_transformer": true,
+      "verified": false
+    },
+    {
+      "id": "crestron_dm_rmc_100_f",
+      "label": "DM FIBER\nROOM CONTROLLER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-RMC-100-F",
+      "category": "dm_receiver",
+      "zone": "display_wall",
+      "patterns": [
+        "DM-RMC-100-F",
+        "DMRMC100F"
+      ],
+      "inputs": [
+        [
+          "DM IN",
+          "sfp"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUT",
+          "hdmi"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "IR 1",
+          "phx"
+        ],
+        [
+          "IR 2",
+          "phx"
+        ],
+        [
+          "COM",
+          "phx"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "has_transformer": true,
+      "verified": false
+    },
+    {
+      "id": "crestron_dm_rmc_4k_100_c_1g",
+      "label": "DIGITAL MEDIA\nTRANSMITTER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-RMC-4K-100-C-1G",
+      "category": "dm_transmitter",
+      "zone": "display_wall",
+      "patterns": [
+        "DM-RMC-4K-100-C-1G",
+        "DMRMC4K100C1G"
+      ],
+      "inputs": [
+        [
+          "HDMI IN",
+          "hdmi"
+        ]
+      ],
+      "outputs": [
+        [
+          "IR OUTPUT",
+          "phx"
+        ],
+        [
+          "DM OUT",
+          "rj45"
+        ],
+        [
+          "DC 24V",
+          "dc"
+        ],
+        [
+          "COM",
+          "phx"
+        ]
+      ],
+      "lan_ports": [],
+      "verified": true
+    },
+    {
+      "id": "crestron_dm_rmc_4k_scaler_c",
+      "label": "DM SCALING\nROOM CONTROLLER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-RMC-4K-SCALER-C",
+      "category": "dm_receiver",
+      "zone": "display_wall",
+      "patterns": [
+        "DM-RMC-4K-SCALER-C(?!Z)",
+        "DMRMC4KSCALERC"
+      ],
+      "inputs": [
+        [
+          "DM IN",
+          "rj45"
+        ],
+        [
+          "HDMI IN",
+          "hdmi"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUT",
+          "hdmi"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "RELAY 1",
+          "phx2"
+        ],
+        [
+          "RELAY 2",
+          "phx2"
+        ],
+        [
+          "IR OUT 1",
+          "phx2"
+        ],
+        [
+          "IR OUT 2",
+          "phx2"
+        ],
+        [
+          "AUDIO OUT",
+          "phx5"
+        ],
+        [
+          "COM",
+          "phx5"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "has_transformer": true,
+      "verified": false
+    },
+    {
+      "id": "crestron_dm_rmc_4kz_100_c",
+      "label": "DM ROOM\nCONTROLLER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-RMC-4KZ-100-C",
+      "category": "dm_receiver",
+      "zone": "display_wall",
+      "patterns": [
+        "DM-RMC-4KZ-100-C(?!.*SCALER)",
+        "DMRMC4KZ100C"
+      ],
+      "inputs": [
+        [
+          "DM IN",
+          "rj45"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUT",
+          "hdmi"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "COM",
+          "phx"
+        ],
+        [
+          "IR 1",
+          "phx"
+        ],
+        [
+          "IR 2",
+          "phx"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_dm_rmc_4kz_scaler_c",
+      "label": "DM RECEIVER &\nROOM CTRL'R W/ SCALER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-RMC-4KZ-SCALER-C",
+      "category": "dm_receiver",
+      "zone": "display_wall",
+      "patterns": [
+        "DM-RMC-4KZ-SCALER-C",
+        "DMRMC4KZSCALERC"
+      ],
+      "inputs": [
+        [
+          "DM IN",
+          "rj45"
+        ],
+        [
+          "HDMI IN",
+          "hdmi"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUT",
+          "hdmi"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "RELAY 1",
+          "phx2"
+        ],
+        [
+          "RELAY 2",
+          "phx2"
+        ],
+        [
+          "IR OUT 1",
+          "phx2"
+        ],
+        [
+          "IR OUT 2",
+          "phx2"
+        ],
+        [
+          "AUDIO OUT",
+          "phx5"
+        ],
+        [
+          "COM",
+          "phx5"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_dm_tx_201_c",
+      "label": "DM TRANSMITTER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-TX-201-C",
+      "category": "dm_transmitter",
+      "zone": "under_tabletop",
+      "patterns": [
+        "DM-TX-201-C",
+        "DMTX201C"
+      ],
+      "inputs": [
+        [
+          "HDMI IN",
+          "hdmi"
+        ],
+        [
+          "RGB IN",
+          "db15"
+        ],
+        [
+          "USB HID",
+          "usb_b"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "DM OUT",
+          "rj45"
+        ],
+        [
+          "HDMI OUT",
+          "hdmi"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_dm_tx_4k_302",
+      "label": "DM TRANSMITTER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-TX-4K-302-C",
+      "category": "dm_transmitter",
+      "zone": "under_tabletop",
+      "patterns": [
+        "DM-TX-4K-302-C(?!Z)",
+        "DMTX4K302C"
+      ],
+      "inputs": [
+        [
+          "HDMI IN 1",
+          "hdmi"
+        ],
+        [
+          "HDMI IN 2",
+          "hdmi"
+        ],
+        [
+          "DISPLAYPORT IN",
+          "dp"
+        ],
+        [
+          "COMPUTER",
+          "usb_b"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUT",
+          "hdmi"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "IR",
+          "phx2"
+        ],
+        [
+          "DM OUT",
+          "rj45"
+        ],
+        [
+          "COM",
+          "phx5"
+        ],
+        [
+          "USB HID",
+          "usb_a"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "has_transformer": true,
+      "verified": false
+    },
+    {
+      "id": "crestron_dm_tx_4kz_100_c_1g",
+      "label": "WALL PLATE\nTRANSMITTER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-TX-4KZ-100-C-1G",
+      "category": "dm_transmitter",
+      "zone": "tabletop",
+      "patterns": [
+        "DM-TX-4KZ-100-C-1G",
+        "DMTX4KZ100C1G"
+      ],
+      "inputs": [
+        [
+          "24VDC",
+          "term2"
+        ],
+        [
+          "HDMI IN",
+          "hdmi"
+        ],
+        [
+          "SERVICE",
+          "usb_a"
+        ]
+      ],
+      "outputs": [
+        [
+          "IR OUT",
+          "phx2"
+        ],
+        [
+          "COM",
+          "phx3"
+        ],
+        [
+          "DM OUT",
+          "rj45"
+        ]
+      ],
+      "lan_ports": [],
+      "verified": true
+    },
+    {
+      "id": "crestron_dm_tx_4kz_302_c",
+      "label": "DM TRANSMITTER",
+      "manufacturer": "CRESTRON",
+      "model": "DM-TX-4KZ-302-C",
+      "category": "dm_transmitter",
+      "zone": "under_tabletop",
+      "patterns": [
+        "DM-TX-4KZ-302-C",
+        "DMTX4KZ302C"
+      ],
+      "inputs": [
+        [
+          "HDMI IN 1",
+          "hdmi"
+        ],
+        [
+          "HDMI IN 2",
+          "hdmi"
+        ],
+        [
+          "DISPLAYPORT IN",
+          "dp"
+        ],
+        [
+          "COMPUTER",
+          "usb_b"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUT",
+          "hdmi"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "IR",
+          "phx2"
+        ],
+        [
+          "DM OUT",
+          "rj45"
+        ],
+        [
+          "COM",
+          "phx5"
+        ],
+        [
+          "USB HID",
+          "usb_a"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_dm_xio_dir_enterprise",
+      "label": "NVX DIRECTOR\nENTERPRISE",
+      "manufacturer": "CRESTRON",
+      "model": "DM-XIO-DIR-ENT",
+      "category": "nvx_director",
+      "zone": "rack",
+      "patterns": [
+        "DM-XIO-DIR-ENT",
+        "DMXIODIRENT"
+      ],
+      "inputs": [
+        [
+          "AC INLET",
+          "c13"
+        ]
+      ],
+      "outputs": [
+        [
+          "LAN 1",
+          "rj45"
+        ],
+        [
+          "LAN 2",
+          "rj45"
+        ],
+        [
+          "CONSOLE",
+          "rj45"
+        ]
+      ],
+      "lan_ports": [
+        "LAN 1",
+        "LAN 2"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_dmf_ci_8",
+      "label": "DM-NVX-C & DMCF\n8 X CARD CHASSIS",
+      "manufacturer": "CRESTRON",
+      "model": "DMF-CI-8",
+      "category": "card_chassis",
+      "zone": "rack",
+      "patterns": [
+        "DMF-CI-8",
+        "DMFCI8"
+      ],
+      "inputs": [
+        [
+          "AC INLET",
+          "c13"
+        ],
+        [
+          "USB-B USB",
+          "usb_b"
+        ],
+        [
+          "USB-A USB",
+          "usb_a"
+        ],
+        [
+          "DMF-CI-8",
+          "rj45"
+        ],
+        [
+          "SERIAL CONSOLE",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "DMF-CI-8"
+      ],
+      "verified": true
+    },
+    {
+      "id": "crestron_dmps3_4k_250",
+      "label": "DIGITALMEDIA\nPRESENTATION SYSTEM",
+      "manufacturer": "CRESTRON",
+      "model": "DMPS3-4K-250-C",
+      "category": "presentation_switcher",
+      "zone": "rack",
+      "patterns": [
+        "DMPS3-4K-250-C",
+        "DMPS34K250C"
+      ],
+      "inputs": [
+        [
+          "AC INLET",
+          "c13"
+        ],
+        [
+          "COM A DB9",
+          "db9"
+        ],
+        [
+          "HDMI 1",
+          "hdmi"
+        ],
+        [
+          "HDMI 2",
+          "hdmi"
+        ],
+        [
+          "HDMI 3",
+          "hdmi"
+        ],
+        [
+          "HDMI 4",
+          "hdmi"
+        ],
+        [
+          "HDMI 5",
+          "hdmi"
+        ],
+        [
+          "HDMI 6",
+          "hdmi"
+        ],
+        [
+          "DM 7",
+          "rj45"
+        ],
+        [
+          "IR IN",
+          "phx3"
+        ],
+        [
+          "INPUT 1",
+          "phx"
+        ],
+        [
+          "INPUT 2",
+          "phx"
+        ],
+        [
+          "INPUT 3",
+          "phx"
+        ],
+        [
+          "INPUT 4",
+          "phx"
+        ],
+        [
+          "AUD IN 1",
+          "phx5"
+        ],
+        [
+          "AUD IN 2",
+          "phx5"
+        ],
+        [
+          "AUD IN 3",
+          "phx5"
+        ],
+        [
+          "AUD IN 4",
+          "phx5"
+        ],
+        [
+          "AUD IN 5",
+          "phx5"
+        ],
+        [
+          "MC1",
+          "phx3"
+        ],
+        [
+          "LN1",
+          "phx3"
+        ],
+        [
+          "MC2",
+          "phx3"
+        ],
+        [
+          "LN2",
+          "phx3"
+        ],
+        [
+          "MC3",
+          "phx3"
+        ],
+        [
+          "LN3",
+          "phx3"
+        ],
+        [
+          "MC4",
+          "phx3"
+        ],
+        [
+          "LN4",
+          "phx3"
+        ],
+        [
+          "MC5",
+          "phx3"
+        ],
+        [
+          "LN5",
+          "phx3"
+        ],
+        [
+          "MC6",
+          "phx3"
+        ],
+        [
+          "LN6",
+          "phx3"
+        ],
+        [
+          "COMPUTER",
+          "usb_b"
+        ],
+        [
+          "CTRL SUBNET",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI 1",
+          "hdmi"
+        ],
+        [
+          "DM 2",
+          "rj45"
+        ],
+        [
+          "IR/SERIAL 1",
+          "phx2"
+        ],
+        [
+          "IR/SERIAL 2",
+          "phx2"
+        ],
+        [
+          "IR/SERIAL 3",
+          "phx2"
+        ],
+        [
+          "IR/SERIAL 4",
+          "phx2"
+        ],
+        [
+          "RELAY 1",
+          "phx2"
+        ],
+        [
+          "RELAY 2",
+          "phx2"
+        ],
+        [
+          "COM B DB9",
+          "db9"
+        ],
+        [
+          "COM 1",
+          "phx"
+        ],
+        [
+          "COM 2",
+          "phx"
+        ],
+        [
+          "COM 3",
+          "phx"
+        ],
+        [
+          "COM 4",
+          "phx"
+        ],
+        [
+          "NET",
+          "phx"
+        ],
+        [
+          "SERVICE",
+          "usb_b"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "CONTENT LAN",
+          "rj45"
+        ],
+        [
+          "PROG OUT",
+          "phx5"
+        ],
+        [
+          "AUX OUT 1",
+          "phx5"
+        ],
+        [
+          "AUX OUT 2",
+          "phx5"
+        ],
+        [
+          "SPKR OUT L 4\u03a9/8\u03a9",
+          "term2"
+        ],
+        [
+          "SPKR OUT R 4\u03a9/8\u03a9",
+          "term2"
+        ],
+        [
+          "SPKR OUT 70/100V",
+          "term2"
+        ]
+      ],
+      "lan_ports": [
+        "LAN",
+        "CONTENT LAN",
+        "CTRL SUBNET"
+      ],
+      "verified": true
+    },
+    {
+      "id": "crestron_dmps3_4k_350",
+      "label": "DIGITALMEDIA\nPRESENTATION SYSTEM",
+      "manufacturer": "CRESTRON",
+      "model": "DMPS3-4K-350-C",
+      "category": "presentation_switcher",
+      "zone": "rack",
+      "patterns": [
+        "DMPS3-4K-350-C",
+        "DMPS34K350C"
+      ],
+      "inputs": [
+        [
+          "AC INLET",
+          "c13"
+        ],
+        [
+          "COM A DB9",
+          "db9"
+        ],
+        [
+          "HDMI 1",
+          "hdmi"
+        ],
+        [
+          "HDMI 2",
+          "hdmi"
+        ],
+        [
+          "HDMI 3",
+          "hdmi"
+        ],
+        [
+          "HDMI 4",
+          "hdmi"
+        ],
+        [
+          "HDMI 5",
+          "hdmi"
+        ],
+        [
+          "HDMI 6",
+          "hdmi"
+        ],
+        [
+          "DM 7",
+          "rj45"
+        ],
+        [
+          "DM 8",
+          "rj45"
+        ],
+        [
+          "IR IN",
+          "phx3"
+        ],
+        [
+          "INPUT 1",
+          "phx"
+        ],
+        [
+          "INPUT 2",
+          "phx"
+        ],
+        [
+          "INPUT 3",
+          "phx"
+        ],
+        [
+          "INPUT 4",
+          "phx"
+        ],
+        [
+          "AUD IN 1",
+          "phx5"
+        ],
+        [
+          "AUD IN 2",
+          "phx5"
+        ],
+        [
+          "AUD IN 3",
+          "phx5"
+        ],
+        [
+          "AUD IN 4",
+          "phx5"
+        ],
+        [
+          "AUD IN 5",
+          "phx5"
+        ],
+        [
+          "MC1",
+          "phx3"
+        ],
+        [
+          "LN1",
+          "phx3"
+        ],
+        [
+          "MC2",
+          "phx3"
+        ],
+        [
+          "LN2",
+          "phx3"
+        ],
+        [
+          "MC3",
+          "phx3"
+        ],
+        [
+          "LN3",
+          "phx3"
+        ],
+        [
+          "MC4",
+          "phx3"
+        ],
+        [
+          "LN4",
+          "phx3"
+        ],
+        [
+          "MC5",
+          "phx3"
+        ],
+        [
+          "LN5",
+          "phx3"
+        ],
+        [
+          "MC6",
+          "phx3"
+        ],
+        [
+          "LN6",
+          "phx3"
+        ],
+        [
+          "COMPUTER",
+          "usb_b"
+        ],
+        [
+          "CTRL SUBNET",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI 1",
+          "hdmi"
+        ],
+        [
+          "HDMI 2",
+          "hdmi"
+        ],
+        [
+          "DM 3",
+          "rj45"
+        ],
+        [
+          "DM 4",
+          "rj45"
+        ],
+        [
+          "IR/SERIAL 1",
+          "phx2"
+        ],
+        [
+          "IR/SERIAL 2",
+          "phx2"
+        ],
+        [
+          "IR/SERIAL 3",
+          "phx2"
+        ],
+        [
+          "IR/SERIAL 4",
+          "phx2"
+        ],
+        [
+          "RELAY 1",
+          "phx2"
+        ],
+        [
+          "RELAY 2",
+          "phx2"
+        ],
+        [
+          "COM B DB9",
+          "db9"
+        ],
+        [
+          "COM 1",
+          "phx"
+        ],
+        [
+          "COM 2",
+          "phx"
+        ],
+        [
+          "COM 3",
+          "phx"
+        ],
+        [
+          "COM 4",
+          "phx"
+        ],
+        [
+          "NET",
+          "phx"
+        ],
+        [
+          "SERVICE",
+          "usb_b"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "CONTENT LAN",
+          "rj45"
+        ],
+        [
+          "PROG OUT",
+          "phx5"
+        ],
+        [
+          "AUX OUT 1",
+          "phx5"
+        ],
+        [
+          "AUX OUT 2",
+          "phx5"
+        ],
+        [
+          "SPKR OUT L 4\u03a9/8\u03a9",
+          "term2"
+        ],
+        [
+          "SPKR OUT R 4\u03a9/8\u03a9",
+          "term2"
+        ],
+        [
+          "SPKR OUT 70/100V",
+          "term2"
+        ]
+      ],
+      "lan_ports": [
+        "LAN",
+        "CONTENT LAN",
+        "CTRL SUBNET"
+      ],
+      "verified": true
+    },
+    {
+      "id": "crestron_gls_odt_c_cn",
+      "label": "OCCUPANCY\nSENSOR",
+      "manufacturer": "CRESTRON",
+      "model": "GLS-ODT-C-CN",
+      "category": "sensor",
+      "zone": "ceiling",
+      "patterns": [
+        "GLS-ODT-C-CN",
+        "GLSODTCCN"
+      ],
+      "inputs": [
+        [
+          "CRESNET",
+          "phx4"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [],
+      "verified": false
+    },
+    {
+      "id": "crestron_hd_conv_usb_200",
+      "label": "HDMI TO USB\nCONVERTER",
+      "manufacturer": "CRESTRON",
+      "model": "HD-CONV-USB-200",
+      "category": "usb_converter",
+      "zone": "under_tabletop",
+      "patterns": [
+        "HD-CONV-USB-200",
+        "HDCONVUSB200"
+      ],
+      "inputs": [
+        [
+          "HDMI",
+          "hdmi"
+        ],
+        [
+          "USB",
+          "usb_b"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [],
+      "verified": true
+    },
+    {
+      "id": "crestron_hd_conv_usb_250",
+      "label": "USB CONVERTER",
+      "manufacturer": "CRESTRON",
+      "model": "HD-CONV-USB-250",
+      "category": "usb_converter",
+      "zone": "under_tabletop",
+      "patterns": [
+        "HD-CONV-USB-250",
+        "HDCONVUSB250"
+      ],
+      "inputs": [
+        [
+          "RX IN",
+          "rj45"
+        ],
+        [
+          "CAMERA",
+          "usb_b"
+        ],
+        [
+          "CONTENT",
+          "usb_b"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "CAM",
+          "usb_a"
+        ]
+      ],
+      "lan_ports": [],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_hd_conv_usb_260",
+      "label": "USB CONVERTER",
+      "manufacturer": "CRESTRON",
+      "model": "HD-CONV-USB-260",
+      "category": "usb_converter",
+      "zone": "under_tabletop",
+      "patterns": [
+        "HD-CONV-USB-260",
+        "HDCONVUSB260"
+      ],
+      "inputs": [
+        [
+          "RX IN",
+          "rj45"
+        ],
+        [
+          "CAMERA",
+          "usb_b"
+        ],
+        [
+          "CONTENT",
+          "usb_b"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "CAM",
+          "usb_a"
+        ],
+        [
+          "AUX",
+          "usb_a"
+        ]
+      ],
+      "lan_ports": [],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_hd_da2_4kz_e",
+      "label": "1:2 DISTRIBUTION\nAMPLIFIER",
+      "manufacturer": "CRESTRON",
+      "model": "HD-DA2-4KZ-E",
+      "category": "hdmi_da",
+      "zone": "under_tabletop",
+      "patterns": [
+        "HD-DA2-4KZ-E",
+        "HDDA24KZE"
+      ],
+      "inputs": [
+        [
+          "HDMI INPUT",
+          "hdmi"
+        ],
+        [
+          "SERVICE",
+          "usb_a"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "OUTPUT 1",
+          "hdmi"
+        ],
+        [
+          "OUTPUT 2",
+          "hdmi"
+        ]
+      ],
+      "lan_ports": [],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_hd_da8_4kz_e",
+      "label": "1:8 DISTRIBUTION\nAMPLIFIER",
+      "manufacturer": "CRESTRON",
+      "model": "HD-DA8-4KZ-E",
+      "category": "hdmi_da",
+      "zone": "rack",
+      "patterns": [
+        "HD-DA8-4KZ-E",
+        "HDDA84KZE"
+      ],
+      "inputs": [
+        [
+          "HDMI INPUT",
+          "hdmi"
+        ],
+        [
+          "SERVICE",
+          "usb_a"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "OUTPUT 1",
+          "hdmi"
+        ],
+        [
+          "OUTPUT 2",
+          "hdmi"
+        ],
+        [
+          "OUTPUT 3",
+          "hdmi"
+        ],
+        [
+          "OUTPUT 4",
+          "hdmi"
+        ],
+        [
+          "OUTPUT 5",
+          "hdmi"
+        ],
+        [
+          "OUTPUT 6",
+          "hdmi"
+        ],
+        [
+          "OUTPUT 7",
+          "hdmi"
+        ],
+        [
+          "OUTPUT 8",
+          "hdmi"
+        ]
+      ],
+      "lan_ports": [],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_hd_md4x1_4kz_e",
+      "label": "4 X 1 4K60\nHDMI SWITCHER",
+      "manufacturer": "CRESTRON",
+      "model": "HD-MD4X1-4KZ-E",
+      "category": "hdmi_switcher",
+      "zone": "under_tabletop",
+      "patterns": [
+        "HD-MD4X1-4KZ-E",
+        "HDMD4X14KZE"
+      ],
+      "inputs": [
+        [
+          "HDMI 1",
+          "hdmi"
+        ],
+        [
+          "HDMI 2",
+          "hdmi"
+        ],
+        [
+          "HDMI 3",
+          "hdmi"
+        ],
+        [
+          "HDMI 4",
+          "hdmi"
+        ],
+        [
+          "SERVICE",
+          "usb_a"
+        ],
+        [
+          "LAN PoE",
+          "rj45"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUT",
+          "hdmi"
+        ],
+        [
+          "AUDIO OUT",
+          "phx5"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_hd_md4x2_4kz_e",
+      "label": "4 X 2 4K60\nHDMI SWITCHER",
+      "manufacturer": "CRESTRON",
+      "model": "HD-MD4X2-4KZ-E",
+      "category": "hdmi_switcher",
+      "zone": "under_tabletop",
+      "patterns": [
+        "HD-MD4X2-4KZ-E",
+        "HDMD4X24KZE"
+      ],
+      "inputs": [
+        [
+          "HDMI 1",
+          "hdmi"
+        ],
+        [
+          "HDMI 2",
+          "hdmi"
+        ],
+        [
+          "HDMI 3",
+          "hdmi"
+        ],
+        [
+          "HDMI 4",
+          "hdmi"
+        ],
+        [
+          "SERVICE",
+          "usb_a"
+        ],
+        [
+          "LAN PoE",
+          "rj45"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUT 1",
+          "hdmi"
+        ],
+        [
+          "HDMI OUT 2",
+          "hdmi"
+        ],
+        [
+          "AUX 1",
+          "phx5"
+        ],
+        [
+          "AUX 2",
+          "phx5"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_hd_md6x2_4k_e",
+      "label": "6 X 2 4K\nHDMI SWITCHER",
+      "manufacturer": "CRESTRON",
+      "model": "HD-MD6X2-4K-E",
+      "category": "hdmi_switcher",
+      "zone": "rack",
+      "patterns": [
+        "HD-MD6X2-4K-E",
+        "HDMD6X24KE"
+      ],
+      "inputs": [
+        [
+          "HDMI 1",
+          "hdmi"
+        ],
+        [
+          "HDMI 2",
+          "hdmi"
+        ],
+        [
+          "HDMI 3",
+          "hdmi"
+        ],
+        [
+          "HDMI 4",
+          "hdmi"
+        ],
+        [
+          "HDMI 5",
+          "hdmi"
+        ],
+        [
+          "HDMI 6",
+          "hdmi"
+        ],
+        [
+          "SERVICE",
+          "usb_a"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "OUTPUT 1",
+          "hdmi"
+        ],
+        [
+          "OUTPUT 2",
+          "hdmi"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_hd_md8x8_4kz_e",
+      "label": "8 X 8 4K60\nHDMI SWITCHER",
+      "manufacturer": "CRESTRON",
+      "model": "HD-MD8X8-4KZ-E",
+      "category": "hdmi_switcher",
+      "zone": "rack",
+      "patterns": [
+        "HD-MD8X8-4KZ-E",
+        "HDMD8X84KZE"
+      ],
+      "inputs": [
+        [
+          "HDMI 1",
+          "hdmi"
+        ],
+        [
+          "HDMI 2",
+          "hdmi"
+        ],
+        [
+          "HDMI 3",
+          "hdmi"
+        ],
+        [
+          "HDMI 4",
+          "hdmi"
+        ],
+        [
+          "HDMI 5",
+          "hdmi"
+        ],
+        [
+          "HDMI 6",
+          "hdmi"
+        ],
+        [
+          "HDMI 7",
+          "hdmi"
+        ],
+        [
+          "HDMI 8",
+          "hdmi"
+        ],
+        [
+          "SERVICE",
+          "usb_a"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUT 1",
+          "hdmi"
+        ],
+        [
+          "HDMI OUT 2",
+          "hdmi"
+        ],
+        [
+          "HDMI OUT 3",
+          "hdmi"
+        ],
+        [
+          "HDMI OUT 4",
+          "hdmi"
+        ],
+        [
+          "HDMI OUT 5",
+          "hdmi"
+        ],
+        [
+          "HDMI OUT 6",
+          "hdmi"
+        ],
+        [
+          "HDMI OUT 7",
+          "hdmi"
+        ],
+        [
+          "HDMI OUT 8",
+          "hdmi"
+        ],
+        [
+          "AUX 1",
+          "phx5"
+        ],
+        [
+          "AUX 2",
+          "phx5"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_hd_ps622",
+      "label": "8 X 2 4K60 HDR\nPRESENTATION",
+      "manufacturer": "CRESTRON",
+      "model": "HD-PS622",
+      "category": "presentation_switcher",
+      "zone": "rack",
+      "patterns": [
+        "HD-PS622",
+        "HDPS622"
+      ],
+      "inputs": [
+        [
+          "HDMI 1",
+          "hdmi"
+        ],
+        [
+          "HDMI 2",
+          "hdmi"
+        ],
+        [
+          "HDMI 3",
+          "hdmi"
+        ],
+        [
+          "HDMI 4",
+          "hdmi"
+        ],
+        [
+          "HDMI 5",
+          "hdmi"
+        ],
+        [
+          "HDMI 6",
+          "hdmi"
+        ],
+        [
+          "DM LT 7",
+          "rj45"
+        ],
+        [
+          "DM LT 8",
+          "rj45"
+        ],
+        [
+          "SERVICE",
+          "usb_a"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "MC1/LN1",
+          "phx3"
+        ],
+        [
+          "MC2/LN2",
+          "phx3"
+        ],
+        [
+          "LN3",
+          "phx3"
+        ],
+        [
+          "LN4",
+          "phx3"
+        ],
+        [
+          "LN5",
+          "phx3"
+        ],
+        [
+          "LN6",
+          "phx3"
+        ],
+        [
+          "LN7",
+          "phx3"
+        ],
+        [
+          "LN8",
+          "phx3"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI 1",
+          "hdmi"
+        ],
+        [
+          "HDMI 2",
+          "hdmi"
+        ],
+        [
+          "DM LT 1",
+          "hdmi"
+        ],
+        [
+          "DM LT 2",
+          "hdmi"
+        ],
+        [
+          "AUX 1",
+          "phx5"
+        ],
+        [
+          "AUX 2",
+          "phx5"
+        ],
+        [
+          "AUDIO OUT",
+          "hdmi"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "verified": true
+    },
+    {
+      "id": "crestron_huddly_iq",
+      "label": "VIDEO\nCONFERENCE CAMERA",
+      "manufacturer": "CRESTRON",
+      "model": "HUDDLY IQ",
+      "category": "camera",
+      "zone": "display_wall",
+      "patterns": [
+        "HUDDLY IQ",
+        "HUDDLY-IQ",
+        "HUDDLYIQ"
+      ],
+      "inputs": [
+        [
+          "USB-C",
+          "usb_c"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [],
+      "verified": false
+    },
+    {
+      "id": "crestron_huddly_l1",
+      "label": "PTZ\nVIDEO CAMERA",
+      "manufacturer": "CRESTRON",
+      "model": "HUDDLY L1",
+      "category": "camera",
+      "zone": "display_wall",
+      "patterns": [
+        "HUDDLY L1",
+        "HUDDLY-L1",
+        "HUDDLYL1"
+      ],
+      "inputs": [
+        [
+          "LAN PoE+",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN PoE+"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_hz_keypad_1_b",
+      "label": "CAMEO WIRELESS\nKEYPAD",
+      "manufacturer": "CRESTRON",
+      "model": "HZ-KPCN-1-B",
+      "category": "keypad",
+      "zone": "tabletop",
+      "patterns": [
+        "HZ-KPCN-1-B",
+        "HZKPCN1B"
+      ],
+      "inputs": [
+        [
+          "CRESNET",
+          "phx4"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [],
+      "verified": false
+    },
+    {
+      "id": "crestron_intel_cam",
+      "label": "INTELLIGENT\nVIDEO CAMERA",
+      "manufacturer": "CRESTRON",
+      "model": "INTEL-CAM",
+      "category": "camera",
+      "zone": "display_wall",
+      "patterns": [
+        "INTEL-CAM",
+        "INTELCAM"
+      ],
+      "inputs": [
+        [
+          "USB",
+          "usb_c"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [],
+      "verified": false
+    },
+    {
+      "id": "crestron_iv_sam_vx_r",
+      "label": "AUTOMATE VX\nCAMERA TRACKING",
+      "manufacturer": "CRESTRON",
+      "model": "IV-SAM-VX-R-1B",
+      "category": "camera_tracker",
+      "zone": "rack",
+      "patterns": [
+        "IV-SAM-VX",
+        "IVSAMVX"
+      ],
+      "inputs": [
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "AC INLET",
+          "c13"
+        ],
+        [
+          "VIDEO IN 1",
+          "sdi"
+        ],
+        [
+          "VIDEO IN 2",
+          "sdi"
+        ]
+      ],
+      "outputs": [
+        [
+          "VIDEO OUT 1",
+          "sdi"
+        ],
+        [
+          "VIDEO OUT 2",
+          "sdi"
+        ],
+        [
+          "USB OUT",
+          "usb_a"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_mc4_i",
+      "label": "4-SERIES CONTROL\nSYSTEM",
+      "manufacturer": "CRESTRON",
+      "model": "MC4-I",
+      "category": "control_processor",
+      "zone": "rack",
+      "patterns": [
+        "\\bMC4-I\\b"
+      ],
+      "inputs": [
+        [
+          "LAN PoE",
+          "rj45"
+        ],
+        [
+          "VER SI 1",
+          "phx"
+        ],
+        [
+          "VER SI 2",
+          "phx"
+        ],
+        [
+          "IR IN",
+          "ts35"
+        ],
+        [
+          "USB",
+          "usb_a"
+        ]
+      ],
+      "outputs": [
+        [
+          "CRESNET",
+          "phx4"
+        ],
+        [
+          "RELAY 1",
+          "phx2"
+        ],
+        [
+          "RELAY 2",
+          "phx2"
+        ],
+        [
+          "IR 1",
+          "phx2"
+        ],
+        [
+          "IR 2",
+          "phx2"
+        ],
+        [
+          "IR 3",
+          "phx2"
+        ],
+        [
+          "IR 4",
+          "phx2"
+        ],
+        [
+          "COM",
+          "phx3"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE"
+      ],
+      "verified": true
+    },
+    {
+      "id": "crestron_mpc3_102",
+      "label": "PRESENTATION\nCONTROLLER",
+      "manufacturer": "CRESTRON",
+      "model": "MPC3-102",
+      "category": "presentation_controller",
+      "zone": "tabletop",
+      "patterns": [
+        "MPC3-102",
+        "MPC3102"
+      ],
+      "inputs": [
+        [
+          "IO 1",
+          "phx"
+        ],
+        [
+          "IO 2",
+          "phx"
+        ],
+        [
+          "LAN PoE",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "COM",
+          "phx3"
+        ],
+        [
+          "IR",
+          "phx2"
+        ],
+        [
+          "NET",
+          "phx3"
+        ],
+        [
+          "RELAY 1",
+          "phx2"
+        ],
+        [
+          "RELAY 2",
+          "phx2"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE"
+      ],
+      "verified": true
+    },
+    {
+      "id": "crestron_mpc3_201",
+      "label": "PRESENTATION\nCONTROLLER",
+      "manufacturer": "CRESTRON",
+      "model": "MPC3-201",
+      "category": "presentation_controller",
+      "zone": "tabletop",
+      "patterns": [
+        "MPC3-201",
+        "MPC3201"
+      ],
+      "inputs": [
+        [
+          "LAN PoE",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN PoE"
+      ],
+      "verified": true
+    },
+    {
+      "id": "crestron_mpc3_302",
+      "label": "PRESENTATION\nCONTROLLER",
+      "manufacturer": "CRESTRON",
+      "model": "MPC3-302",
+      "category": "presentation_controller",
+      "zone": "tabletop",
+      "patterns": [
+        "MPC3-302",
+        "MPC3302"
+      ],
+      "inputs": [
+        [
+          "LAN PoE",
+          "rj45"
+        ],
+        [
+          "I/O 1",
+          "phx"
+        ],
+        [
+          "I/O 2",
+          "phx"
+        ]
+      ],
+      "outputs": [
+        [
+          "CRESNET",
+          "phx4"
+        ],
+        [
+          "RELAY 1",
+          "phx2"
+        ],
+        [
+          "RELAY 2",
+          "phx2"
+        ],
+        [
+          "IR",
+          "phx2"
+        ],
+        [
+          "COM",
+          "phx5"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE"
+      ],
+      "verified": true
+    },
+    {
+      "id": "crestron_rmc4",
+      "label": "4-SERIES CONTROL\nSYSTEM",
+      "manufacturer": "CRESTRON",
+      "model": "RMC4",
+      "category": "control_processor",
+      "zone": "rack",
+      "patterns": [
+        "\\bRMC4\\b"
+      ],
+      "inputs": [
+        [
+          "DIGITAL IN 1",
+          "phx"
+        ],
+        [
+          "DIGITAL IN 2",
+          "phx"
+        ],
+        [
+          "USB-OTG",
+          "micro_b"
+        ],
+        [
+          "LAN PoE",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "COM",
+          "phx5"
+        ],
+        [
+          "IR 1",
+          "phx2"
+        ],
+        [
+          "IR 2",
+          "phx2"
+        ],
+        [
+          "RELAY 1",
+          "phx2"
+        ],
+        [
+          "RELAY 2",
+          "phx2"
+        ],
+        [
+          "NET",
+          "phx3"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE"
+      ],
+      "verified": true
+    },
+    {
+      "id": "crestron_ts_1070_b_s",
+      "label": "10.1\" TABLETOP\nTOUCH PANEL",
+      "manufacturer": "CRESTRON",
+      "model": "TS-1070-B-S",
+      "category": "touch_panel",
+      "zone": "tabletop",
+      "patterns": [
+        "TS-1070-B-S(?!-T)",
+        "TS1070BS(?!T)"
+      ],
+      "inputs": [
+        [
+          "LAN PoE+",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "USB",
+          "usb_a"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE+"
+      ],
+      "verified": true
+    },
+    {
+      "id": "crestron_ts_1070_b_s_t_v",
+      "label": "10.1\" TABLETOP\nTOUCH SCREEN",
+      "manufacturer": "CRESTRON",
+      "model": "TS-1070-B-S-T-V",
+      "category": "touch_panel",
+      "zone": "tabletop",
+      "patterns": [
+        "TS-1070-B-S-T-V",
+        "TS1070BSTV"
+      ],
+      "inputs": [
+        [
+          "LAN PoE+",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "USB",
+          "usb_a"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE+"
+      ],
+      "verified": true
+    },
+    {
+      "id": "crestron_ts_1070_w_s",
+      "label": "10.1\" TABLETOP\nTOUCH PANEL",
+      "manufacturer": "CRESTRON",
+      "model": "TS-1070-W-S",
+      "category": "touch_panel",
+      "zone": "tabletop",
+      "patterns": [
+        "TS-1070-W-S",
+        "TS1070WS"
+      ],
+      "inputs": [
+        [
+          "LAN PoE+",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "USB",
+          "usb_a"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE+"
+      ],
+      "verified": true
+    },
+    {
+      "id": "crestron_ts_770_b_s",
+      "label": "7\" TABLETOP\nTOUCH PANEL",
+      "manufacturer": "CRESTRON",
+      "model": "TS-770-B-S",
+      "category": "touch_panel",
+      "zone": "tabletop",
+      "patterns": [
+        "TS-770-B-S",
+        "TS770BS"
+      ],
+      "inputs": [
+        [
+          "LAN PoE+",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "USB",
+          "usb_a"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE+"
+      ],
+      "verified": true
+    },
+    {
+      "id": "crestron_ts_770_w_s",
+      "label": "7\" TABLETOP\nTOUCH PANEL",
+      "manufacturer": "CRESTRON",
+      "model": "TS-770-W-S",
+      "category": "touch_panel",
+      "zone": "tabletop",
+      "patterns": [
+        "TS-770-W-S",
+        "TS770WS"
+      ],
+      "inputs": [
+        [
+          "LAN PoE+",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "USB",
+          "usb_a"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE+"
+      ],
+      "verified": true
+    },
+    {
+      "id": "crestron_tsr_310",
+      "label": "HANDHELD\nTOUCH SCREEN REMOTE",
+      "manufacturer": "CRESTRON",
+      "model": "TSR-310",
+      "category": "remote",
+      "zone": "tabletop",
+      "patterns": [
+        "TSR-310",
+        "TSR310"
+      ],
+      "inputs": [
+        [
+          "USB CHARGE",
+          "usb_c"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [],
+      "verified": false
+    },
+    {
+      "id": "crestron_tss_1070_b_s",
+      "label": "10.1\" ROOM\nSCHEDULER",
+      "manufacturer": "CRESTRON",
+      "model": "TSS-1070-B-S",
+      "category": "room_scheduler",
+      "zone": "door_entry",
+      "patterns": [
+        "TSS-1070-B-S(?!-)",
+        "TSS1070BS"
+      ],
+      "inputs": [
+        [
+          "LAN PoE",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN PoE"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_tss_1070_w_s",
+      "label": "10.1\" ROOM\nSCHEDULER",
+      "manufacturer": "CRESTRON",
+      "model": "TSS-1070-W-S",
+      "category": "room_scheduler",
+      "zone": "door_entry",
+      "patterns": [
+        "TSS-1070-W-S",
+        "TSS1070WS"
+      ],
+      "inputs": [
+        [
+          "LAN PoE",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN PoE"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_tss_770_b_s",
+      "label": "7\" ROOM\nSCHEDULER",
+      "manufacturer": "CRESTRON",
+      "model": "TSS-770-B-S",
+      "category": "room_scheduler",
+      "zone": "door_entry",
+      "patterns": [
+        "TSS-770-B-S(?!-)",
+        "TSS770BS(?!L)"
+      ],
+      "inputs": [
+        [
+          "LAN PoE",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN PoE"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_tss_770_b_s_lb_kit",
+      "label": "7\" ROOM SCHEDULER\nWITH LIGHT BAR",
+      "manufacturer": "CRESTRON",
+      "model": "TSS-770-B-S-LB KIT",
+      "category": "room_scheduler",
+      "zone": "door_entry",
+      "patterns": [
+        "TSS-770-B-S-LB",
+        "TSS770BSLB"
+      ],
+      "inputs": [
+        [
+          "LAN PoE",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN PoE"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_tss_770_w_s",
+      "label": "7\" ROOM\nSCHEDULER",
+      "manufacturer": "CRESTRON",
+      "model": "TSS-770-W-S",
+      "category": "room_scheduler",
+      "zone": "door_entry",
+      "patterns": [
+        "TSS-770-W-S",
+        "TSS770WS"
+      ],
+      "inputs": [
+        [
+          "LAN PoE",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN PoE"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_tss_770_w_s_lb_kit",
+      "label": "7\" ROOM SCHEDULER\nWITH LIGHT BAR",
+      "manufacturer": "CRESTRON",
+      "model": "TSS-770-W-S-LB KIT",
+      "category": "room_scheduler",
+      "zone": "door_entry",
+      "patterns": [
+        "TSS-770-W-S-LB",
+        "TSS770WSLB"
+      ],
+      "inputs": [
+        [
+          "LAN PoE",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN PoE"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_tsw_1070",
+      "label": "10.1\" WALL MOUNT\nTOUCH SCREEN",
+      "manufacturer": "CRESTRON",
+      "model": "TSW-1070",
+      "category": "touch_panel",
+      "zone": "display_wall",
+      "patterns": [
+        "TSW-1070(?!-)",
+        "TSW1070(?!-)"
+      ],
+      "inputs": [
+        [
+          "LAN PoE+",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "USB",
+          "usb_a"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE+"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_tsw_1070_b_s",
+      "label": "10.1\" WALL MOUNT\nTOUCH PANEL",
+      "manufacturer": "CRESTRON",
+      "model": "TSW-1070-B-S",
+      "category": "touch_panel",
+      "zone": "display_wall",
+      "patterns": [
+        "TSW-1070-B-S(?!-)",
+        "TSW1070BS(?!T)"
+      ],
+      "inputs": [
+        [
+          "LAN PoE+",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "USB",
+          "usb_a"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE+"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_tsw_1070_b_s_t_v",
+      "label": "10.1\" WALL MOUNT\nTOUCH SCREEN",
+      "manufacturer": "CRESTRON",
+      "model": "TSW-1070-B-S-T-V",
+      "category": "touch_panel",
+      "zone": "display_wall",
+      "patterns": [
+        "TSW-1070-B-S-T-V",
+        "TSW1070BSTV"
+      ],
+      "inputs": [
+        [
+          "LAN PoE+",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "USB",
+          "usb_a"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE+"
+      ],
+      "verified": true
+    },
+    {
+      "id": "crestron_tsw_1070_w_s",
+      "label": "10.1\" WALL MOUNT\nTOUCH PANEL",
+      "manufacturer": "CRESTRON",
+      "model": "TSW-1070-W-S",
+      "category": "touch_panel",
+      "zone": "display_wall",
+      "patterns": [
+        "TSW-1070-W-S",
+        "TSW1070WS"
+      ],
+      "inputs": [
+        [
+          "LAN PoE+",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "USB",
+          "usb_a"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE+"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_tsw_560",
+      "label": "5\" WALL MOUNT\nTOUCH SCREEN",
+      "manufacturer": "CRESTRON",
+      "model": "TSW-560",
+      "category": "touch_panel",
+      "zone": "display_wall",
+      "patterns": [
+        "TSW-560(?!-)",
+        "TSW560(?!-)"
+      ],
+      "inputs": [
+        [
+          "LAN PoE",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN PoE"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_tsw_560p",
+      "label": "5\" WALL MOUNT\nTOUCH SCREEN",
+      "manufacturer": "CRESTRON",
+      "model": "TSW-560P",
+      "category": "touch_panel",
+      "zone": "display_wall",
+      "patterns": [
+        "TSW-560P",
+        "TSW560P"
+      ],
+      "inputs": [
+        [
+          "LAN PoE",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN PoE"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_tsw_570",
+      "label": "5\" WALL MOUNT\nTOUCH SCREEN",
+      "manufacturer": "CRESTRON",
+      "model": "TSW-570",
+      "category": "touch_panel",
+      "zone": "display_wall",
+      "patterns": [
+        "TSW-570(?!-)",
+        "TSW570(?!-)"
+      ],
+      "inputs": [
+        [
+          "LAN PoE+",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "USB",
+          "usb_a"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE+"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_tsw_770",
+      "label": "7\" WALL MOUNT\nTOUCH SCREEN",
+      "manufacturer": "CRESTRON",
+      "model": "TSW-770",
+      "category": "touch_panel",
+      "zone": "display_wall",
+      "patterns": [
+        "TSW-770(?!-)",
+        "TSW770(?!-)"
+      ],
+      "inputs": [
+        [
+          "LAN PoE+",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "USB",
+          "usb_a"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE+"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_tsw_770_b_s",
+      "label": "7\" WALL MOUNT\nTOUCH PANEL",
+      "manufacturer": "CRESTRON",
+      "model": "TSW-770-B-S",
+      "category": "touch_panel",
+      "zone": "display_wall",
+      "patterns": [
+        "TSW-770-B-S",
+        "TSW770BS"
+      ],
+      "inputs": [
+        [
+          "LAN PoE+",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "USB",
+          "usb_a"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE+"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_tsw_770_w_s",
+      "label": "7\" WALL MOUNT\nTOUCH PANEL",
+      "manufacturer": "CRESTRON",
+      "model": "TSW-770-W-S",
+      "category": "touch_panel",
+      "zone": "display_wall",
+      "patterns": [
+        "TSW-770-W-S",
+        "TSW770WS"
+      ],
+      "inputs": [
+        [
+          "LAN PoE+",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "USB",
+          "usb_a"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE+"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_uc_2_t_v_i",
+      "label": "TABLETOP AUDIO\nCONFERENCE SYSTEM",
+      "manufacturer": "CRESTRON",
+      "model": "UC-2-T-V-I",
+      "category": "audio_conference",
+      "zone": "tabletop",
+      "patterns": [
+        "UC-2-T-V-I",
+        "UC2TVI"
+      ],
+      "inputs": [
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "USB",
+          "micro_b"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN"
+      ],
+      "verified": true
+    },
+    {
+      "id": "crestron_uc_b31_t",
+      "label": "TEAMS ROOMS\nVIDEO BAR KIT",
+      "manufacturer": "CRESTRON",
+      "model": "UC-B31-T",
+      "category": "uc_kit",
+      "zone": "display_wall",
+      "patterns": [
+        "UC-B31-T",
+        "UCB31T"
+      ],
+      "inputs": [
+        [
+          "LAN PoE+",
+          "rj45"
+        ],
+        [
+          "HDMI",
+          "hdmi"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUT",
+          "hdmi"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE+"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_uc_brkt_200",
+      "label": "TEAMS UC ENGINE",
+      "manufacturer": "CRESTRON",
+      "model": "UC-BRKT-200-S-T-ASSY (ASUS MINI PC)",
+      "category": "uc_engine",
+      "zone": "under_tabletop",
+      "patterns": [
+        "UC-BRKT-200",
+        "UCBRKT200"
+      ],
+      "inputs": [
+        [
+          "HDMI",
+          "hdmi"
+        ],
+        [
+          "USB",
+          "usb_b"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "MIC",
+          "ts35"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUT",
+          "hdmi"
+        ],
+        [
+          "DP",
+          "dp"
+        ],
+        [
+          "HEADPHONE",
+          "trs35"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_uc_brkt_250",
+      "label": "TEAMS UC ENGINE",
+      "manufacturer": "CRESTRON",
+      "model": "UC-BRKT-250-P-T-ASSY (ASUS MINI PC)",
+      "category": "uc_engine",
+      "zone": "under_tabletop",
+      "patterns": [
+        "UC-BRKT-250",
+        "UCBRKT250"
+      ],
+      "inputs": [
+        [
+          "RX IN",
+          "rj45"
+        ],
+        [
+          "CAMERA",
+          "usb_b"
+        ],
+        [
+          "CONTENT",
+          "usb_b"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "MIC",
+          "ts35"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "CAM",
+          "usb_a"
+        ],
+        [
+          "HDMI OUT",
+          "hdmi"
+        ],
+        [
+          "DP",
+          "dp"
+        ],
+        [
+          "HEADPHONE",
+          "trs35"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_uc_brkt_260",
+      "label": "TEAMS UC ENGINE",
+      "manufacturer": "CRESTRON",
+      "model": "UC-BRKT-260-P-T-ASSY (ASUS MINI PC)",
+      "category": "uc_engine",
+      "zone": "under_tabletop",
+      "patterns": [
+        "UC-BRKT-260",
+        "UCBRKT260"
+      ],
+      "inputs": [
+        [
+          "RX IN",
+          "rj45"
+        ],
+        [
+          "CAMERA",
+          "usb_b"
+        ],
+        [
+          "CONTENT",
+          "usb_b"
+        ],
+        [
+          "AUX",
+          "usb_a"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "MIC",
+          "mj"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "CAM",
+          "usb_a"
+        ],
+        [
+          "HDMI OUT",
+          "hdmi"
+        ],
+        [
+          "DP",
+          "dp"
+        ],
+        [
+          "HEADPHONE",
+          "mj"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_uc_engine",
+      "label": "UC ENGINE",
+      "manufacturer": "CRESTRON",
+      "model": "UC-ENGINE",
+      "category": "uc_engine",
+      "zone": "under_tabletop",
+      "patterns": [
+        "\\bUC-ENGINE\\b(?!-)",
+        "UC ENGINE"
+      ],
+      "inputs": [
+        [
+          "HDMI",
+          "hdmi"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "PLUG 19VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUT",
+          "hdmi"
+        ],
+        [
+          "DP",
+          "dp"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "has_transformer": true,
+      "verified": false
+    },
+    {
+      "id": "crestron_uc_mm30_t",
+      "label": "TEAMS ROOMS\nMINI MEETING SPACE",
+      "manufacturer": "CRESTRON",
+      "model": "UC-MM30-T",
+      "category": "uc_kit",
+      "zone": "display_wall",
+      "patterns": [
+        "UC-MM30-T",
+        "UCMM30T"
+      ],
+      "inputs": [
+        [
+          "LAN PoE+",
+          "rj45"
+        ],
+        [
+          "USB-C",
+          "usb_c"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUT",
+          "hdmi"
+        ]
+      ],
+      "lan_ports": [
+        "LAN PoE+"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_uc_mx40_t",
+      "label": "TEAMS ROOMS\nMEDIUM MEETING KIT",
+      "manufacturer": "CRESTRON",
+      "model": "UC-MX40-T",
+      "category": "uc_kit",
+      "zone": "rack",
+      "patterns": [
+        "UC-MX40-T",
+        "UCMX40T"
+      ],
+      "inputs": [
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "HDMI",
+          "hdmi"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUT",
+          "hdmi"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_uc_mx50_t",
+      "label": "TEAMS ROOMS\nLARGE MEETING KIT",
+      "manufacturer": "CRESTRON",
+      "model": "UC-MX50-T",
+      "category": "uc_kit",
+      "zone": "rack",
+      "patterns": [
+        "UC-MX50-T",
+        "UCMX50T"
+      ],
+      "inputs": [
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "HDMI",
+          "hdmi"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUT 1",
+          "hdmi"
+        ],
+        [
+          "HDMI OUT 2",
+          "hdmi"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "verified": false
+    },
+    {
+      "id": "crestron_uc_pr",
+      "label": "UC PRESENTATION\nTRANSMITTER",
+      "manufacturer": "CRESTRON",
+      "model": "UC-PR",
+      "category": "uc_transmitter",
+      "zone": "under_tabletop",
+      "patterns": [
+        "\\bUC-PR\\b"
+      ],
+      "inputs": [
+        [
+          "HDMI IN",
+          "hdmi"
+        ],
+        [
+          "USB-A (2.0)",
+          "usb_a"
+        ],
+        [
+          "USB-B (2.0)",
+          "usb_b"
+        ],
+        [
+          "USB-C (2.0)",
+          "usb_c"
+        ],
+        [
+          "USB-B ACC (3.0)",
+          "usb_b"
+        ],
+        [
+          "POE+",
+          "rj45"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "TO RX",
+          "rj45"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ]
+      ],
+      "lan_ports": [
+        "POE+",
+        "LAN"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_uc_sb_p50",
+      "label": "COLLABORATION\nVIDEO BAR",
+      "manufacturer": "CRESTRON",
+      "model": "UC-SB-P50",
+      "category": "video_bar",
+      "zone": "display_wall",
+      "patterns": [
+        "UC-SB-P50",
+        "UCSBP50"
+      ],
+      "inputs": [
+        [
+          "AUX IN",
+          "ts35"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "USB",
+          "usb_c"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_uc_sb1",
+      "label": "UC CONFERENCE\nSOUNDBAR",
+      "manufacturer": "CRESTRON",
+      "model": "UC-SB1",
+      "category": "soundbar",
+      "zone": "display_wall",
+      "patterns": [
+        "\\bUC-SB1\\b(?!-)"
+      ],
+      "inputs": [
+        [
+          "PC",
+          "usb_b"
+        ],
+        [
+          "AUDIO IN",
+          "ts35"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "AUDIO OUT",
+          "ts35"
+        ]
+      ],
+      "lan_ports": [],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crestron_uc_sb1_cam",
+      "label": "UC VIDEO CONFERENCE\nSOUNDBAR & CAMERA",
+      "manufacturer": "CRESTRON",
+      "model": "UC-SB1-CAM",
+      "category": "video_bar",
+      "zone": "display_wall",
+      "patterns": [
+        "UC-SB1-CAM",
+        "UCSB1CAM"
+      ],
+      "inputs": [
+        [
+          "PC",
+          "usb_b"
+        ],
+        [
+          "AUDIO IN",
+          "ts35"
+        ],
+        [
+          "PLUG 24VDC",
+          "plug"
+        ]
+      ],
+      "outputs": [
+        [
+          "AUDIO OUT",
+          "ts35"
+        ]
+      ],
+      "lan_ports": [],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "crown_dci_4_300n",
+      "label": "4 CHANNEL AMP",
+      "manufacturer": "CROWN",
+      "model": "DCi 4 300N",
+      "category": "amplifier",
+      "zone": "rack",
+      "patterns": [
+        "DCi 4 300N",
+        "DCi4300N"
+      ],
+      "inputs": [
+        [
+          "INPUT 1",
+          "phx"
+        ],
+        [
+          "INPUT 2",
+          "phx"
+        ],
+        [
+          "INPUT 3",
+          "phx"
+        ],
+        [
+          "INPUT 4",
+          "phx"
+        ],
+        [
+          "AC 240V",
+          "c13"
+        ]
+      ],
+      "outputs": [
+        [
+          "OUTPUT 1",
+          "screw"
+        ],
+        [
+          "OUTPUT 2",
+          "screw"
+        ],
+        [
+          "OUTPUT 3",
+          "screw"
+        ],
+        [
+          "OUTPUT 4",
+          "screw"
+        ]
+      ],
+      "lan_ports": [],
+      "verified": true
+    },
+    {
+      "id": "crown_dci_8_300n",
+      "label": "8 CHANNEL AMP",
+      "manufacturer": "CROWN",
+      "model": "DCi 8 300N",
+      "category": "amplifier",
+      "zone": "rack",
+      "patterns": [
+        "DCi 8 300N",
+        "DCi8300N"
+      ],
+      "inputs": [
+        [
+          "INPUT 1",
+          "phx"
+        ],
+        [
+          "INPUT 2",
+          "phx"
+        ],
+        [
+          "INPUT 3",
+          "phx"
+        ],
+        [
+          "INPUT 4",
+          "phx"
+        ],
+        [
+          "INPUT 5",
+          "phx"
+        ],
+        [
+          "INPUT 6",
+          "phx"
+        ],
+        [
+          "INPUT 7",
+          "phx"
+        ],
+        [
+          "INPUT 8",
+          "phx"
+        ],
+        [
+          "AC 240V",
+          "c13"
+        ]
+      ],
+      "outputs": [
+        [
+          "OUTPUT 1",
+          "screw"
+        ],
+        [
+          "OUTPUT 2",
+          "screw"
+        ],
+        [
+          "OUTPUT 3",
+          "screw"
+        ],
+        [
+          "OUTPUT 4",
+          "screw"
+        ],
+        [
+          "OUTPUT 5",
+          "screw"
+        ],
+        [
+          "OUTPUT 6",
+          "screw"
+        ],
+        [
+          "OUTPUT 7",
+          "screw"
+        ],
+        [
+          "OUTPUT 8",
+          "screw"
+        ]
+      ],
+      "lan_ports": [],
+      "verified": true
+    },
+    {
+      "id": "epson_eb_l730u",
+      "label": "LASER\nPROJECTOR",
+      "manufacturer": "EPSON",
+      "model": "EB-L730U",
+      "category": "projector",
+      "zone": "ceiling",
+      "patterns": [
+        "EB-L730U"
+      ],
+      "inputs": [
+        [
+          "HDMI 1",
+          "hdmi"
+        ],
+        [
+          "HDMI 2",
+          "hdmi"
+        ],
+        [
+          "HDBaseT",
+          "rj45"
+        ],
+        [
+          "RS-232",
+          "db9"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "AC INLET",
+          "c13"
+        ]
+      ],
+      "outputs": [
+        [
+          "AUDIO OUT",
+          "mj"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "verified": true
+    },
+    {
+      "id": "epson_generic",
+      "label": "LASER\nPROJECTOR",
+      "manufacturer": "EPSON",
+      "model": "PROJECTOR",
+      "category": "projector",
+      "zone": "ceiling",
+      "patterns": [
+        "EPSON.*PROJECTOR",
+        "EPSON.*EB-(?!L730U)",
+        "EB-L\\d"
+      ],
+      "inputs": [
+        [
+          "HDMI 1",
+          "hdmi"
+        ],
+        [
+          "HDMI 2",
+          "hdmi"
+        ],
+        [
+          "HDBaseT",
+          "rj45"
+        ],
+        [
+          "RS-232",
+          "db9"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "AC INLET",
+          "c13"
+        ]
+      ],
+      "outputs": [
+        [
+          "AUDIO OUT",
+          "mj"
+        ]
+      ],
+      "lan_ports": [
+        "LAN"
+      ],
+      "verified": true
+    },
+    {
+      "id": "inogeni_toggle",
+      "label": "USB SWITCHER",
+      "manufacturer": "INOGENI",
+      "model": "TOGGLE",
+      "category": "usb_converter",
+      "zone": "under_tabletop",
+      "patterns": [
+        "INOGENI.*TOGGLE",
+        "TOGGLE"
+      ],
+      "inputs": [
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ],
+        [
+          "DC 5V",
+          "dc"
+        ]
+      ],
+      "outputs": [
+        [
+          "PC 1",
+          "usb_b"
+        ],
+        [
+          "PC 2",
+          "usb_b"
+        ],
+        [
+          "USB-A",
+          "usb_a"
+        ]
+      ],
+      "lan_ports": [],
+      "verified": true
+    },
+    {
+      "id": "jabra_panacast50",
+      "label": "VIDEO BAR",
+      "manufacturer": "JABRA",
+      "model": "PANACAST 50",
+      "category": "video_bar",
+      "zone": "display_wall",
+      "patterns": [
+        "PanaCast 50",
+        "PANACAST.*50"
+      ],
+      "inputs": [
+        [
+          "USB C",
+          "usb_c"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "DC 5V",
+          "dc"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN"
+      ],
+      "verified": true
+    },
+    {
+      "id": "karray_tornado_kt2",
+      "label": "SURFACE MOUNTED\nSPEAKER",
+      "manufacturer": "K-ARRAY",
+      "model": "TORNADO-KT2",
+      "category": "loudspeaker",
+      "zone": "ceiling",
+      "patterns": [
+        "TORNADO-KT2",
+        "TORNADO"
+      ],
+      "inputs": [
+        [
+          "IN",
+          "4pin"
+        ]
+      ],
+      "outputs": [
+        [
+          "LOOP",
+          "4pin"
+        ]
+      ],
+      "lan_ports": [],
+      "verified": true
+    },
+    {
+      "id": "karray_vyper_kv52",
+      "label": "LINE ARRAY\nLOUDSPEAKER",
+      "manufacturer": "K-ARRAY",
+      "model": "VYPER-KV52 II",
+      "category": "loudspeaker",
+      "zone": "ceiling",
+      "patterns": [
+        "VYPER-KV52",
+        "VYPER"
+      ],
+      "inputs": [
+        [
+          "IN",
+          "2pin"
+        ]
+      ],
+      "outputs": [
+        [
+          "LOOP",
+          "2pin"
+        ]
+      ],
+      "lan_ports": [],
+      "verified": true
+    },
+    {
+      "id": "lightware_da2hdmi_4kplus",
+      "label": "HDMI DA",
+      "manufacturer": "LIGHTWARE",
+      "model": "DA2HDMI-4K-PLUS",
+      "category": "hdmi_da",
+      "zone": "under_tabletop",
+      "patterns": [
+        "DA2HDMI-4K-PLUS",
+        "DA2.*HDMI.*4K",
+        "LIGHTWARE.*DA2"
+      ],
+      "inputs": [
+        [
+          "HDMI IN",
+          "hdmi"
+        ],
+        [
+          "USB-M",
+          "usb_m"
+        ],
+        [
+          "DC 5V",
+          "dc"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUT 1",
+          "hdmi"
+        ],
+        [
+          "HDMI OUT 2",
+          "hdmi"
+        ]
+      ],
+      "lan_ports": [],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "logitech_rally_bar",
+      "label": "VC BAR",
+      "manufacturer": "LOGITECH",
+      "model": "RALLY BAR",
+      "category": "video_bar",
+      "zone": "display_wall",
+      "patterns": [
+        "Rally Bar(?! Mini)",
+        "960-001311"
+      ],
+      "inputs": [
+        [
+          "HDMI IN",
+          "hdmi"
+        ],
+        [
+          "USB-C",
+          "usb_c"
+        ],
+        [
+          "LAN/POE+",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUT 1",
+          "hdmi"
+        ],
+        [
+          "HDMI OUT 2",
+          "hdmi"
+        ],
+        [
+          "USB",
+          "usb_b"
+        ]
+      ],
+      "lan_ports": [
+        "LAN/POE+"
+      ],
+      "verified": true
+    },
+    {
+      "id": "logitech_rally_bar_mini",
+      "label": "VC BAR MINI",
+      "manufacturer": "LOGITECH",
+      "model": "RALLY BAR MINI",
+      "category": "video_bar",
+      "zone": "display_wall",
+      "patterns": [
+        "Rally Bar Mini",
+        "960-001340",
+        "RALLY BAR MINI"
+      ],
+      "inputs": [
+        [
+          "HDMI IN",
+          "hdmi"
+        ],
+        [
+          "USB-C",
+          "usb_c"
+        ],
+        [
+          "LAN/POE+",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUT 1",
+          "hdmi"
+        ],
+        [
+          "USB",
+          "usb_b"
+        ]
+      ],
+      "lan_ports": [
+        "LAN/POE+"
+      ],
+      "verified": true
+    },
+    {
+      "id": "logitech_tap_ip",
+      "label": "ROOM\nCONTROLLER",
+      "manufacturer": "LOGITECH",
+      "model": "TAP IP",
+      "category": "touch_panel",
+      "zone": "tabletop",
+      "patterns": [
+        "TAP IP(?! Scheduler)",
+        "952-000085",
+        "Logitech TAP IP"
+      ],
+      "inputs": [
+        [
+          "LAN/POE+",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN/POE+"
+      ],
+      "verified": true
+    },
+    {
+      "id": "logitech_tap_scheduler",
+      "label": "ROOM BOOKING\nPANEL",
+      "manufacturer": "LOGITECH",
+      "model": "TAP SCHEDULER",
+      "category": "room_scheduler",
+      "zone": "door_entry",
+      "patterns": [
+        "TAP Scheduler",
+        "952-000091"
+      ],
+      "inputs": [
+        [
+          "LAN/POE+",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN/POE+"
+      ],
+      "verified": true
+    },
+    {
+      "id": "magewell_usb_capture_hdmi",
+      "label": "HDMI CAPTURE",
+      "manufacturer": "MAGEWELL",
+      "model": "USB CAPTURE HDMI GEN 2",
+      "category": "hdmi_capture",
+      "zone": "under_tabletop",
+      "patterns": [
+        "MAGEWELL.*HDMI",
+        "USB CAPTURE HDMI"
+      ],
+      "inputs": [
+        [
+          "HDMI IN",
+          "hdmi"
+        ]
+      ],
+      "outputs": [
+        [
+          "USB OUT",
+          "usb_a"
+        ]
+      ],
+      "lan_ports": [],
+      "verified": true
+    },
+    {
+      "id": "qsc_ad_c6t",
+      "label": "CEILING\nLOUDSPEAKER",
+      "manufacturer": "QSC",
+      "model": "AD-C6T",
+      "category": "loudspeaker",
+      "zone": "ceiling",
+      "patterns": [
+        "AD-C6T",
+        "AD-C4T"
+      ],
+      "inputs": [
+        [
+          "IN",
+          "4pin"
+        ]
+      ],
+      "outputs": [
+        [
+          "LOOP",
+          "4pin"
+        ]
+      ],
+      "lan_ports": [],
+      "verified": true
+    },
+    {
+      "id": "qsc_ad_p6t",
+      "label": "PENDANT\nLOUDSPEAKER",
+      "manufacturer": "QSC",
+      "model": "AD-P6T",
+      "category": "loudspeaker",
+      "zone": "ceiling",
+      "patterns": [
+        "AD-P6T",
+        "ADP6T"
+      ],
+      "inputs": [
+        [
+          "IN",
+          "4pin"
+        ]
+      ],
+      "outputs": [
+        [
+          "LOOP",
+          "4pin"
+        ]
+      ],
+      "lan_ports": [],
+      "verified": true
+    },
+    {
+      "id": "qsc_nc110",
+      "label": "ePTZ CAMERA",
+      "manufacturer": "QSC",
+      "model": "NC-110",
+      "category": "camera",
+      "zone": "ceiling",
+      "patterns": [
+        "NC-110",
+        "NC110"
+      ],
+      "inputs": [
+        [
+          "LAN(PoE)",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN(PoE)"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qsc_nc20x60",
+      "label": "PTZ CAMERA",
+      "manufacturer": "QSC",
+      "model": "NC-20X60",
+      "category": "camera",
+      "zone": "ceiling",
+      "patterns": [
+        "NC-20X60",
+        "NC20X60"
+      ],
+      "inputs": [
+        [
+          "LAN(PoE)",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN(PoE)"
+      ],
+      "verified": true
+    },
+    {
+      "id": "qsc_nv32h",
+      "label": "NETWORK VIDEO\nPROCESSOR",
+      "manufacturer": "QSC",
+      "model": "NV-32-H",
+      "category": "network_video",
+      "zone": "rack",
+      "patterns": [
+        "NV-32-H",
+        "NV32H"
+      ],
+      "inputs": [
+        [
+          "HDMI IN 1",
+          "hdmi"
+        ],
+        [
+          "HDMI IN 2",
+          "hdmi"
+        ],
+        [
+          "HDMI IN 3",
+          "hdmi"
+        ],
+        [
+          "MJ",
+          "mj"
+        ],
+        [
+          "USB B",
+          "usb_b"
+        ],
+        [
+          "LAN A",
+          "rj45"
+        ],
+        [
+          "LAN B",
+          "rj45"
+        ],
+        [
+          "DC 48V",
+          "dc"
+        ]
+      ],
+      "outputs": [
+        [
+          "HDMI OUT 1",
+          "hdmi"
+        ],
+        [
+          "HDMI OUT 2",
+          "hdmi"
+        ],
+        [
+          "AUDIO OUT",
+          "mj"
+        ]
+      ],
+      "lan_ports": [
+        "LAN A"
+      ],
+      "has_transformer": true,
+      "verified": true
+    },
+    {
+      "id": "qsc_tsc101_g3",
+      "label": "10\" TOUCH PANEL",
+      "manufacturer": "QSC",
+      "model": "TSC-101-G3",
+      "category": "touch_panel",
+      "zone": "tabletop",
+      "patterns": [
+        "TSC-101-G3",
+        "TSC101"
+      ],
+      "inputs": [
+        [
+          "LAN (PoE)",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN (PoE)"
+      ],
+      "verified": true
+    },
+    {
+      "id": "samsung_qm55r",
+      "label": "55\" DISPLAY",
+      "manufacturer": "SAMSUNG",
+      "model": "QM55R",
+      "category": "display",
+      "zone": "display_wall",
+      "patterns": [
+        "QM55R",
+        "Samsung.*QM55",
+        "LH55QM"
+      ],
+      "inputs": [
+        [
+          "HDMI IN 1",
+          "hdmi"
+        ],
+        [
+          "HDMI IN 2",
+          "hdmi"
+        ],
+        [
+          "DP IN",
+          "dp"
+        ],
+        [
+          "AUDIO OUT",
+          "mj"
+        ],
+        [
+          "RS-232",
+          "mj"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "AC 240V",
+          "c13"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN"
+      ],
+      "verified": true
+    },
+    {
+      "id": "samsung_qm65r",
+      "label": "65\" DISPLAY",
+      "manufacturer": "SAMSUNG",
+      "model": "QM65R",
+      "category": "display",
+      "zone": "display_wall",
+      "patterns": [
+        "QM65R",
+        "Samsung.*QM65",
+        "LH65QM"
+      ],
+      "inputs": [
+        [
+          "HDMI IN 1",
+          "hdmi"
+        ],
+        [
+          "HDMI IN 2",
+          "hdmi"
+        ],
+        [
+          "DP IN",
+          "dp"
+        ],
+        [
+          "AUDIO OUT",
+          "mj"
+        ],
+        [
+          "RS-232",
+          "mj"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "AC 240V",
+          "c13"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN"
+      ],
+      "verified": true
+    },
+    {
+      "id": "samsung_qm85r",
+      "label": "85\" DISPLAY",
+      "manufacturer": "SAMSUNG",
+      "model": "QM85R",
+      "category": "display",
+      "zone": "display_wall",
+      "patterns": [
+        "QM85R",
+        "Samsung.*QM85",
+        "LH85QM"
+      ],
+      "inputs": [
+        [
+          "HDMI IN 1",
+          "hdmi"
+        ],
+        [
+          "HDMI IN 2",
+          "hdmi"
+        ],
+        [
+          "DP IN",
+          "dp"
+        ],
+        [
+          "AUDIO OUT",
+          "mj"
+        ],
+        [
+          "RS-232",
+          "mj"
+        ],
+        [
+          "LAN",
+          "rj45"
+        ],
+        [
+          "AC 240V",
+          "c13"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN"
+      ],
+      "verified": true
+    },
+    {
+      "id": "sennheiser_tcc2",
+      "label": "CEILING\nMICROPHONE ARRAY",
+      "manufacturer": "SENNHEISER",
+      "model": "TCC 2",
+      "category": "ceiling_mic",
+      "zone": "ceiling",
+      "patterns": [
+        "TCC 2",
+        "TCC2",
+        "Sennheiser TCC"
+      ],
+      "inputs": [
+        [
+          "DANTE PRI",
+          "rj45"
+        ],
+        [
+          "DANTE SEC",
+          "rj45"
+        ],
+        [
+          "LAN(PoE)",
+          "rj45"
+        ]
+      ],
+      "outputs": [
+        [
+          "AUDIO OUT",
+          "phx"
+        ]
+      ],
+      "lan_ports": [
+        "LAN(PoE)"
+      ],
+      "verified": true
+    },
+    {
+      "id": "shure_mxa710_2ft",
+      "label": "CEILING\nMICROPHONE ARRAY",
+      "manufacturer": "SHURE",
+      "model": "MXA710-2FT",
+      "category": "ceiling_mic",
+      "zone": "ceiling",
+      "patterns": [
+        "MXA710-2FT",
+        "MXA710.*2FT"
+      ],
+      "inputs": [
+        [
+          "LAN(PoE)",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN(PoE)"
+      ],
+      "verified": true
+    },
+    {
+      "id": "shure_mxa710_4ft",
+      "label": "CEILING\nMICROPHONE ARRAY",
+      "manufacturer": "SHURE",
+      "model": "MXA710-4FT",
+      "category": "ceiling_mic",
+      "zone": "ceiling",
+      "patterns": [
+        "MXA710-4FT",
+        "MXA710.*4FT"
+      ],
+      "inputs": [
+        [
+          "LAN(PoE)",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN(PoE)"
+      ],
+      "verified": true
+    },
+    {
+      "id": "shure_mxwapt4",
+      "label": "WIRELESS\nACCESS POINT",
+      "manufacturer": "SHURE",
+      "model": "MXWAPT4",
+      "category": "wireless_ap",
+      "zone": "ceiling",
+      "patterns": [
+        "MXWAPT4"
+      ],
+      "inputs": [
+        [
+          "LAN (PoE)",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN (PoE)"
+      ],
+      "verified": true
+    },
+    {
+      "id": "shure_mxwncs4",
+      "label": "NETWORKED\nCHARGING STATION",
+      "manufacturer": "SHURE",
+      "model": "MXWNCS4",
+      "category": "charging_station",
+      "zone": "tabletop",
+      "patterns": [
+        "MXWNCS4"
+      ],
+      "inputs": [
+        [
+          "LAN",
+          "rj45"
+        ]
+      ],
+      "outputs": [],
+      "lan_ports": [
+        "LAN"
+      ],
+      "verified": true
+    }
+  ],
+  "connector_types": {
+    "hdmi": "HDMI",
+    "dp": "DP",
+    "dvi": "DVI-D",
+    "rj45": "RJ45",
+    "sfp": "SFP",
+    "phx": "PHX",
+    "phx2": "PHX2",
+    "phx3": "PHX3",
+    "phx4": "PHX4",
+    "phx5": "PHX5",
+    "usb_a": "USB-A",
+    "usb_b": "USB-B",
+    "usb_c": "USB-C",
+    "usb_m": "USB-M",
+    "micro_b": "MICRO-B",
+    "mj": "MJ",
+    "ts35": "3.5TS",
+    "trs35": "3.5TRS",
+    "db9": "DB9",
+    "db15": "DB15",
+    "c13": "C13",
+    "plug": "PLUG",
+    "dc": "DC",
+    "term2": "TERM.2",
+    "screw": "SCREW",
+    "sma": "SMA",
+    "2pin": "2PIN-E",
+    "4pin": "4PIN-E",
+    "9pinm": "9PINM",
+    "sdi": "SDI"
+  },
+  "verification_note": "Entries with 'verified': false are based on general Crestron knowledge and should be checked against actual DWG blocks."
+}
